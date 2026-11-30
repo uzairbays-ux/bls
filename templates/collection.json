@@ -52,7 +52,7 @@
           "type": "category",
           "settings": {
             "collection": "sports-bra",
-            "image": "shopify://shop_images/Sports.webp",
+            "image": "shopify://shop_images/440x660_Bra_Closeup.png",
             "title": "Sports",
             "show_on": "bras,padded,non-padded,wired-1,non-wired,bras-lace,bras-cotton,bralette,seamless-bra,panties-bundles-sets-bra-panty-sets,bras-polyester-polyamide,bras-skin-shade,pushup,front-open,by-style-crop-top,maternity,teens-bra,bras-bundles-sets-bra-panty-sets,strapless-1,strapless,nursing-bras"
           }
@@ -158,15 +158,6 @@
             "show_on": "panties,hipster,panties-lace-1,panties-cotton,panties-polyester-polyamide,panties-panty-sets,teens-panty,breathable-lace-panty,seamless-panties,highwaisted,boxer-panties,classic-panties,panty-packs"
           }
         },
-        "cat_p2": {
-          "type": "category",
-          "settings": {
-            "collection": "hipster",
-            "image": "shopify://shop_images/Hipster.webp",
-            "title": "Hipster",
-            "show_on": "panties,hipster,panties-lace-1,panties-cotton,panties-polyester-polyamide,panties-panty-sets,teens-panty,breathable-lace-panty,seamless-panties,highwaisted,boxer-panties,classic-panties,panty-packs"
-          }
-        },
         "category_6gnWzG": {
           "type": "category",
           "settings": {
@@ -191,6 +182,15 @@
             "collection": "seamless-panties",
             "image": "shopify://shop_images/Seamless_80f6e69c-7c19-42e1-a11e-cf810ea273e2.webp",
             "title": "Seamless",
+            "show_on": "panties,hipster,panties-lace-1,panties-cotton,panties-polyester-polyamide,panties-panty-sets,teens-panty,breathable-lace-panty,seamless-panties,highwaisted,boxer-panties,classic-panties,panty-packs"
+          }
+        },
+        "cat_p2": {
+          "type": "category",
+          "settings": {
+            "collection": "hipster",
+            "image": "shopify://shop_images/Hipster.webp",
+            "title": "Hipster",
             "show_on": "panties,hipster,panties-lace-1,panties-cotton,panties-polyester-polyamide,panties-panty-sets,teens-panty,breathable-lace-panty,seamless-panties,highwaisted,boxer-panties,classic-panties,panty-packs"
           }
         },
