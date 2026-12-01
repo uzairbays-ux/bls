@@ -581,7 +581,7 @@
     "seo_instagram": "https://www.instagram.com/blsukofficial",
     "seo_facebook": "https://www.facebook.com/blsukofficial/",
     "seo_noindex": "copy-of-store-locator, copy-of-breast-shape, home-page-2, avada-best-sellers, bls-catalog, non-discount, top-picks",
-    "wac_offer_show": false
+    "wac_offer_show": true
   },
   "presets": {
     "Horizon": {
