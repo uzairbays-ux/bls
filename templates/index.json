@@ -14,6 +14,7 @@
       "blocks": {
         "slide_pink_party": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/1580_x_800_desktop.jpg",
             "image_asset": "",
@@ -37,7 +38,6 @@
         },
         "slide_1": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
             "image_asset": "",
@@ -61,7 +61,6 @@
         },
         "slide_2": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.31.41.jpg",
             "image_asset": "",
@@ -84,7 +83,6 @@
         },
         "slide_3": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.32.10.jpg",
             "image_asset": "",
