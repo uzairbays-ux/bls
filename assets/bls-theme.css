@@ -31,7 +31,7 @@
   background: var(--wac-top-nav-bg, var(--wac-black));
   color: var(--wac-top-nav-color, #fff);
   font-family: var(--wac-font-sans);
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 18.2px;
 }
 
@@ -282,7 +282,7 @@
   /* smaller on phones: 30px bar, 11px text */
   .wac-promo {
     height: 30px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     line-height: 1.3;
     letter-spacing: 1.2px;
@@ -460,7 +460,7 @@
   padding: 0;
   transform: none;
   font-family: var(--wac-font-sans);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   line-height: 1;
   color: var(--wac-ink);
@@ -853,7 +853,7 @@
   }
 
   .wac-hero__button {
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
     line-height: 19.8px;
     padding: 9px 45px;
   }
@@ -1324,7 +1324,7 @@
   }
 
   .wac-rich__button {
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
     line-height: 19.8px;
   }
 }
@@ -1545,7 +1545,7 @@
 @media screen and (max-width: 749px) {
   .wac-card__sizes {
     padding-left: 0;
-    font-size: 11px;
+    font-size: 12px;
   }
 }
 
@@ -1660,7 +1660,7 @@
 }
 
 .wac-card__rating-count {
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
 }
 
@@ -1832,7 +1832,7 @@
 .wac-footer__consent,
 .wac-footer__consent p {
   margin: 0;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   line-height: 18px;
   color: #fff;
 }
@@ -1865,7 +1865,7 @@
 
 .wac-footer__form-msg {
   margin: 0;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
 }
 
 .wac-footer__note {
@@ -1882,7 +1882,7 @@
 .wac-footer__note-text,
 .wac-footer__note-text p {
   margin: 0;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   line-height: 18px;
 }
 
@@ -1915,7 +1915,7 @@
 
 .wac-footer__info {
   background: #5f5a58;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   line-height: 19.8px;
   letter-spacing: 0.25px;
 }
@@ -2184,7 +2184,7 @@
   }
 
   .wac-iwt__button {
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
     line-height: 24px;
   }
 }
@@ -2445,7 +2445,7 @@
   padding: 0 5px;
   border-radius: 9px;
   background: var(--wac-badge);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
 }
 
@@ -2531,7 +2531,7 @@
   align-items: center;
   gap: 10px;
   padding: 8px 0;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 21.45px;
   cursor: pointer;
 }
@@ -2629,7 +2629,7 @@
   border: 1px solid #d9d9d9;
   border-radius: 30px;
   color: var(--wac-ink);
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   text-decoration: none;
 }
 
@@ -2846,7 +2846,7 @@
 }
 
 .wac-drawer__title {
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   text-transform: uppercase;
 }
 
@@ -2990,7 +2990,7 @@ html.wac-drawer-open {
 
   .wac-colhead__label {
     padding: 8px 4px;
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
   }
 
   .wac-section-coll {
@@ -3049,7 +3049,7 @@ html.wac-drawer-open {
   .wac-coll__tile-btn {
     height: 42px;
     padding: 0 32px;
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
   }
 
   .wac-coll .wac-card__info {
@@ -3058,7 +3058,7 @@ html.wac-drawer-open {
   }
 
   .wac-coll .wac-card__title {
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     line-height: 16.9px;
   }
 
@@ -3097,7 +3097,7 @@ html.wac-drawer-open {
 
 .wac-pdp {
   font-family: var(--wac-font-sans);
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 21.45px;
   color: var(--wac-ink);
 }
@@ -3254,7 +3254,7 @@ html.wac-drawer-open {
 
 .wac-pdp__vendor {
   margin: 0 0 4px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 21.45px;
   color: #535353;
 }
@@ -3293,7 +3293,7 @@ html.wac-drawer-open {
   padding: 4px 12px;
   border-radius: 30px;
   background: #e6dcd2;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 12px;
   letter-spacing: 0.5px;
@@ -3303,7 +3303,7 @@ html.wac-drawer-open {
 
 .wac-pdp__style {
   margin-top: 10px;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   line-height: 19.8px;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -3407,7 +3407,7 @@ html.wac-drawer-open {
 
 .wac-pdp__swatch-text {
   margin-top: 6px;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
   line-height: 16px;
   letter-spacing: 0.5px;
@@ -3631,7 +3631,7 @@ html.wac-drawer-open {
   background: #2b2526;
   color: #fff;
   font-family: inherit;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -3674,14 +3674,14 @@ html.wac-drawer-open {
 
 .wac-pdp__message {
   margin: 10px 0 0;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   color: #b3261e;
 }
 
 .wac-pdp__ship {
   margin-top: 20px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   line-height: 15px;
 }
@@ -3741,7 +3741,7 @@ button.wac-pdp__feature-head {
   margin-bottom: 8px;
   padding-bottom: 8px;
   border-bottom: 1px solid #b7b7b7;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   line-height: 19.8px;
   letter-spacing: 1px;
@@ -3787,7 +3787,7 @@ button.wac-pdp__feature-head {
 /* accordions */
 .wac-pdp__accs {
   padding: 15px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 23.4px;
   letter-spacing: 0.5px;
 }
@@ -3855,7 +3855,7 @@ button.wac-pdp__feature-head {
 .wac-pdp__acc-body table {
   width: 100%;
   border-collapse: collapse;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 1.5;
 }
 
@@ -3998,7 +3998,7 @@ button.wac-pdp__feature-head {
 }
 
 .wac-pcard__more {
-  font-size: 10px;
+  font-size: 12px;
   text-transform: uppercase;
 }
 
@@ -4152,7 +4152,7 @@ button.wac-pdp__feature-head {
 
   .wac-pdp__style {
     margin-top: 3px;
-    font-size: 10px;
+    font-size: 12px;
     line-height: 16.5px;
   }
 
@@ -4179,7 +4179,7 @@ button.wac-pdp__feature-head {
   }
 
   .wac-pdp__guide {
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     line-height: 19.5px;
   }
 
@@ -4203,7 +4203,7 @@ button.wac-pdp__feature-head {
 
   .wac-pdp__size label {
     padding: 7px 8px;
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
     line-height: 19.8px;
   }
 
@@ -4412,7 +4412,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 .wac-share__label {
   margin-right: 4px;
   font-family: var(--wac-font-sans);
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   letter-spacing: 0.6px;
   text-transform: uppercase;
@@ -4454,7 +4454,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   left: calc(100% + 8px);
   top: 50%;
   transform: translateY(-50%);
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   white-space: nowrap;
   color: var(--wac-ink);
 }
@@ -4478,7 +4478,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   background: var(--wac-badge);
   box-shadow: 0 0 0 2px var(--color-background, #fff);
   font-family: var(--wac-font-sans);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   line-height: 1;
   color: var(--wac-ink);
@@ -4578,14 +4578,14 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 }
 
 .wac-wl__soldout {
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   color: #8a1c12;
 }
 
 .wac-wl__view {
   align-self: flex-start;
   margin-top: 4px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   color: var(--wac-ink);
   text-decoration: underline;
@@ -4681,9 +4681,14 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 
   .wac-card__flag {
     padding: 6px 9px;
-    font-size: 10px;
-    line-height: 10px;
+    font-size: 12px;
+    line-height: 12px;
     letter-spacing: 0.3px;
+  }
+
+  /* narrow cards: the offer pill reads "3 for Rs.9,500" so it fits at a readable size */
+  .wac-card__flag-prefix {
+    display: none;
   }
 }
 
@@ -4702,7 +4707,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 .wac-404__eyebrow {
   margin: 0 0 6px;
   font-family: var(--wac-font-sans);
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 1.6px;
   text-transform: uppercase;
@@ -4831,7 +4836,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 
 .wac-404__footnote {
   margin: 22px 0 0;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-style: italic;
   color: #777;
 }
@@ -4913,7 +4918,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 
 .wac-search-pills__label {
   flex: 0 0 auto;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.6px;
   text-transform: uppercase;
@@ -4935,7 +4940,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   border-radius: 22px;
   background: #fff;
   color: var(--wac-ink);
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 1;
   white-space: nowrap;
   text-decoration: none;
@@ -4994,7 +4999,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 
 .wac-coll__more-status {
   margin: 0;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   letter-spacing: 0.3px;
   color: #666;
 }
@@ -5112,7 +5117,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 }
 
 .wac-srch__other-type {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -5126,14 +5131,14 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 }
 
 .wac-srch__other-text {
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 1.5;
   color: #555;
 }
 
 .wac-srch__other-link {
   margin-top: auto;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -5222,7 +5227,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 
 .wac-ship__text {
   margin: 0 0 9px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 1.4;
   color: var(--wac-ink);
 }
@@ -5271,7 +5276,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   flex-wrap: wrap;
   gap: 2px 12px;
   margin: 4px 0 0;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   color: #666;
 }
 
@@ -5285,7 +5290,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 }
 
 .cart-items__unit-price-wrapper {
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   color: var(--wac-ink);
 }
@@ -5333,7 +5338,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   justify-content: center;
   gap: 6px;
   margin: 10px 0 0;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   color: #666;
 }
 
@@ -5382,7 +5387,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   border-radius: 10px;
   background: #1e1e1e;
   color: #fff;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   cursor: pointer;
 }
@@ -5455,7 +5460,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 .wac-rev__label {
   margin: 0 0 12px;
   font-family: var(--wac-font-sans);
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 700;
   letter-spacing: 0.3px;
 }
@@ -5474,7 +5479,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   grid-template-columns: 54px 1fr 28px;
   align-items: center;
   gap: 10px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
 }
 
 .wac-rev__bar {
@@ -5539,7 +5544,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 }
 
 .wac-rev__count {
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
 }
 
@@ -5589,7 +5594,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   background: #fff;
   color: #111;
   font: inherit;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   cursor: pointer;
 }
@@ -5651,7 +5656,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 
 .wac-rev__list .jdgm-rev__author,
 .wac-rev__list .jdgm-rev__timestamp {
-  font-size: calc(13px * var(--bls-fs)) !important;
+  font-size: max(12px, calc(13px * var(--bls-fs))) !important;
   color: #555 !important;
 }
 
@@ -5919,7 +5924,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   background: #fff;
   color: #1e1e1e;
   font: inherit;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   letter-spacing: 0.5px;
   text-transform: uppercase;
   cursor: pointer;
@@ -5961,7 +5966,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 
 .bls-chart__title {
   margin: 0 0 4px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   letter-spacing: 0.6px;
   text-align: center;
@@ -5972,7 +5977,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 .bls-chart__lead {
   margin: 0 0 12px;
   color: #555;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   text-align: center;
 }
 
@@ -6005,7 +6010,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 
 .bls-chart__table thead th {
   background: var(--wac-blush);
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -6054,7 +6059,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 .bls-chart__note {
   margin: 12px 0 0;
   color: #666;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   text-align: center;
 }
 
@@ -6079,7 +6084,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   .bls-chart__table th,
   .bls-chart__table td {
     padding: 9px 10px;
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
   }
 }
 
@@ -6181,7 +6186,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   background: #111;
   color: #fff;
   font: inherit;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -6194,7 +6199,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 }
 
 .wac-pdp__option-head .bls-sg__link {
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
 }
 
 /* the site card inside the product page carousels */
@@ -6358,7 +6363,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   background: none !important;
   color: var(--wac-ink) !important;
   font-family: var(--wac-font-sans);
-  font-size: calc(12.5px * var(--bls-fs));
+  font-size: max(12px, calc(12.5px * var(--bls-fs)));
   font-weight: 600;
   letter-spacing: 0.7px;
   text-transform: uppercase;
@@ -6391,7 +6396,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 /* product page breadcrumb */
 .wac-pdp__crumbs {
   margin: 0 0 8px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 21px;
   color: #111;
   text-transform: capitalize;
@@ -6420,7 +6425,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   .wac-pdp__crumbs {
     order: -1;
     margin-bottom: 6px;
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
   }
 }
 
@@ -6484,7 +6489,7 @@ html.wac-zoom-open {
 }
 
 .wac-zoom__count {
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   letter-spacing: 0.5px;
   color: #555;
 }
@@ -6577,7 +6582,7 @@ html.wac-zoom-open {
   flex: 0 0 auto;
   margin: 0;
   padding: 10px 0 16px;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   text-align: center;
   color: #777;
 }
@@ -6685,7 +6690,7 @@ html.wac-zoom-open {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 500;
   text-transform: none;
 }
@@ -6752,7 +6757,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   color: #333;
   white-space: nowrap;
 }
@@ -6774,7 +6779,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
   background: #fff;
   color: #111;
   font-family: var(--wac-font-sans);
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -6956,7 +6961,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
     padding: 0 60px 0 20px;
     color: var(--wac-ink);
     font-family: var(--wac-font-sans);
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     font-weight: 600;
     letter-spacing: 1.6px;
     text-transform: uppercase;
@@ -7002,7 +7007,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
     padding: 0 20px;
     color: var(--wac-ink);
     font-family: var(--wac-font-sans);
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     font-weight: 600;
     letter-spacing: 1.4px;
     text-transform: uppercase;
@@ -7178,7 +7183,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
     border-radius: 40px;
     background: var(--wac-blush);
     color: #111;
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 1.5px;
     text-transform: uppercase;
@@ -7188,7 +7193,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
   .wac-footer__consent p {
     margin: 12px 0 0;
     color: #a8a8a8;
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
     line-height: 1.55;
     text-align: center;
   }
@@ -7235,7 +7240,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
 
   .wac-footer .wac-footer__heading {
     font-family: var(--wac-font-sans);
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     font-weight: 600;
     letter-spacing: 1.6px;
     line-height: 1.3;
@@ -7286,7 +7291,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
     gap: 8px 18px;
     margin: 0;
     color: #9a9a9a;
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
     line-height: 1.5;
     text-align: center;
   }
@@ -7398,7 +7403,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
 
   .wac-tiles--mobile-swipe .wac-tile__text p {
     margin: 6px 0 0;
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     line-height: 1.5;
   }
 
@@ -7408,7 +7413,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
 
   .wac-tiles--mobile-swipe .wac-tile__button {
     padding: 7px 22px;
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.6;
   }
 
@@ -7522,7 +7527,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
 
   .wac-featured .wac-featured__sub p {
     margin: 0;
-    font-size: calc(12px * var(--bls-fs));
+    font-size: 12px;
     line-height: 1.55;
   }
 
@@ -7953,14 +7958,14 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
   .wac-pdp__size label {
     height: 38px;
     padding: 0 6px;
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     line-height: 1;
   }
 
   /* accordion text smaller on phones (the .rte paragraph size was winning) */
   .wac-pdp__acc-head {
     padding: 14px 0;
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     line-height: 1.4;
     letter-spacing: 0.6px;
   }
@@ -7970,7 +7975,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
   .wac-pdp__acc-body.rte li,
   .wac-pdp__acc-body.rte td,
   .wac-pdp__acc-body.rte th {
-    font-size: calc(13px * var(--bls-fs));
+    font-size: max(12px, calc(13px * var(--bls-fs)));
     line-height: 1.65;
     letter-spacing: 0.1px;
   }
@@ -7995,7 +8000,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
   background: #1e1e1e;
   color: #fff;
   font-family: var(--wac-font-sans);
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 1.5px;
   text-decoration: none;
@@ -8147,7 +8152,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
   display: -webkit-box;
   margin-top: 8px;
   overflow: hidden;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   line-height: 1.35;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
@@ -8156,7 +8161,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
 .bls-cart-recs__price {
   display: block;
   margin-top: 3px;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.35;
 }
@@ -8288,7 +8293,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
     background: none;
     color: #4a4443;
     font-family: var(--wac-font-sans);
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 500;
     line-height: 1;
     letter-spacing: 0.2px;
@@ -8398,7 +8403,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
     background: #2b2526;
     box-shadow: 0 0 0 1.5px #fff;
     color: #fff;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 600;
     line-height: 16px;
     text-align: center;
@@ -8628,4 +8633,131 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
 .wac-pdp__desc-note {
   margin-top: 12px;
   font-style: italic;
+}
+
+/* ==========================================================================
+   Site audit, December 2026
+   Phones: every control is at least 44px to tap. Buttons grow a little; text links keep
+   their place and get a taller touch area through padding with a matching negative margin.
+   ========================================================================== */
+.wac-coll__total {
+  margin: -10px 0 16px;
+  color: #666;
+  font-family: var(--wac-font-sans);
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+.wac-rev__top--empty {
+  grid-template-columns: 1fr 1fr;
+}
+
+@media (max-width: 749px) {
+  .wac-coll__total {
+    margin-inline: 2.5%;
+  }
+
+  .wac-rev__top--empty {
+    grid-template-columns: 1fr;
+  }
+
+  .wac-hero__button,
+  .wac-rich__button,
+  .wac-tile__button,
+  .wac-coll__tile-btn,
+  .wac-coll__pill,
+  .wac-card__sizes > summary,
+  .wac-card__title-link,
+  .wac-card__rating,
+  .wac-pdp__size label,
+  .product-usp__arrow,
+  .jdgm-sort-dropdown {
+    min-height: 44px;
+  }
+
+  .wac-card__rating {
+    margin-block: -9px -4px;
+  }
+
+  .wac-footer .wac-footer__link {
+    padding-block: 10.5px;
+  }
+
+  .wac-footer .wac-footer__submit {
+    top: 4px;
+    right: 4px;
+    height: 44px;
+  }
+
+  .wac-hero__control,
+  .wac-colhead__arrows .wac-styles__arrow,
+  .wac-share__link,
+  .wac-pdp__zoom-btn,
+  .wac-rev__pick-star,
+  .wac-footer__social-link {
+    width: 44px;
+    height: 44px;
+  }
+
+  .wac-promo__btn {
+    min-width: 44px;
+  }
+
+  .wac-pdp__qty-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* the sort menu fills its pill */
+  .wac-coll__select {
+    height: 44px;
+    margin-block: -6px;
+  }
+
+  .wac-featured__link {
+    margin-top: 0;
+    margin-bottom: -12px;
+    padding-block: 12px;
+  }
+
+  /* underlined link: the room goes above, so the line stays under the words */
+  .wac-iwt__button {
+    margin-top: -4px;
+    padding-top: 19px;
+  }
+
+  .bls-sg__link,
+  .wac-pdp__rating {
+    margin-block: -12px;
+    padding-block: 12px;
+  }
+
+  .wac-pdp__crumbs a,
+  .wac-colhead__crumb {
+    display: inline-block;
+    margin: -13px -10px;
+    padding: 13px 10px;
+  }
+
+  .wac-colhead__more {
+    display: inline-block;
+    margin-block: -12px;
+    padding-block: 12px;
+  }
+
+  .wac-menu-new,
+  .predictive-search-results__card--product .wac-card__flag {
+    font-size: 12px;
+  }
+
+  /* colour dots keep their size; the touch area around each one is wider */
+  .wac-pdp__swatch {
+    position: relative;
+  }
+
+  .wac-pdp__swatch::after {
+    content: '';
+    position: absolute;
+    inset: -5px;
+  }
 }

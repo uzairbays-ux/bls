@@ -492,7 +492,7 @@
 .bls-fit-step__label {
   margin: 30px 0 2px;
   color: var(--fit-text);
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 700;
   letter-spacing: 0.25px;
   text-transform: uppercase;
@@ -501,7 +501,7 @@
 .bls-fit-step__req {
   margin: 0 0 14px;
   color: var(--fit-muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .bls-fit-pair {
@@ -630,7 +630,7 @@
 
 .bls-fit-result__eyebrow {
   margin: 0;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -664,7 +664,7 @@
 
 .bls-fit-result__facts dt {
   color: var(--fit-muted);
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -691,7 +691,7 @@
   max-width: 520px;
   margin: 18px auto 0;
   color: var(--fit-muted);
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 1.6;
 }
 

@@ -53,12 +53,24 @@
           endcomment
           assign video_src = ''
           assign video_h = 0
+          comment
+            and the smallest mp4, about half the size, for phones on a slow connection
+          endcomment
+          assign video_small = ''
+          assign video_small_h = 100000
           for source in block.settings.video_mobile.sources
             if source.format == 'mp4' and source.height <= 1280 and source.height > video_h
               assign video_src = source.url
               assign video_h = source.height
             endif
+            if source.format == 'mp4' and source.height < video_small_h
+              assign video_small = source.url
+              assign video_small_h = source.height
+            endif
           endfor
+          if video_small == video_src
+            assign video_small = ''
+          endif
           assign src_mobile = ''
           if block.settings.image_mobile != blank
             assign src_mobile = block.settings.image_mobile | image_url: width: 1000
@@ -91,14 +103,14 @@
               </picture>
             {%- endif -%}
             {%- if video_src != blank -%}
-              <video class="wac-hero__video" data-wac-hero-video data-src="{{ video_src }}" muted playsinline preload="none" aria-hidden="true"></video>
+              <video class="wac-hero__video" data-wac-hero-video data-src="{{ video_src }}"{% if video_small != blank %} data-src-small="{{ video_small }}"{% endif %} muted playsinline preload="none" aria-hidden="true"></video>
             {%- endif -%}
           </div>
           {%- if block.settings.button_link != blank -%}
             {%- if block.settings.whole_image and block.settings.button_label == blank -%}
               <a class="wac-hero__link" href="{{ block.settings.button_link }}" aria-label="{{ image.alt | default: block.settings.heading | default: 'Shop now' | escape }}"></a>
             {%- else -%}
-              <a class="wac-hero__link" href="{{ block.settings.button_link }}" tabindex="-1" aria-hidden="true"></a>
+              <a class="wac-hero__link" href="{{ block.settings.button_link }}" tabindex="-1" aria-hidden="true" aria-label="{{ block.settings.button_label | default: block.settings.heading | default: 'Shop now' | strip_newlines | escape }}"></a>
             {%- endif -%}
           {%- endif -%}
           <div class="wac-hero__content wac-hero__content--{{ block.settings.position }} wac-hero__content--text-{{ block.settings.text_align }}">
@@ -183,11 +195,15 @@
       // stays as the fallback. Skipped for visitors who ask for less motion or less data
       var phone = window.matchMedia('(max-width: 749px)');
       var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
-      var saveData = navigator.connection && navigator.connection.saveData;
+      var conn = navigator.connection || {};
+      var saveData = conn.saveData;
+      // a very slow connection keeps the photo; a modest one gets the lighter video file
+      var tooSlow = /2g$/.test(conn.effectiveType || '');
+      var modest = conn.effectiveType === '3g' || (conn.downlink > 0 && conn.downlink < 1.5);
       function activeVideo() {
         var slide = root.querySelector('[data-wac-hero-slide].is-active');
         var video = slide && slide.querySelector('[data-wac-hero-video]');
-        if (!video || video.blsFailed || saveData || calm.matches || !phone.matches) return null;
+        if (!video || video.blsFailed || saveData || tooSlow || calm.matches || !phone.matches) return null;
         return video;
       }
       function hasSound(video) {
@@ -221,7 +237,7 @@
           start();
         });
         video.addEventListener('error', function () { videoFailed(video); });
-        video.src = video.dataset.src;
+        video.src = (modest && video.dataset.srcSmall) || video.dataset.src;
       }
       function playVideos() {
         var current = activeVideo();

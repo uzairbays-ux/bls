@@ -29,6 +29,15 @@
     for tag in product.tags
       if offer_tags contains tag
         assign offer_label = tag
+        # the tag reads "3 for 9500": show the amount as a price (Rs.9,500), like every other price on the site
+        assign offer_parts = tag | split: ' for '
+        if offer_parts.size == 2
+          assign offer_amount = offer_parts[1] | remove: ',' | times: 100
+          if offer_amount > 0
+            assign offer_price = offer_amount | money_without_trailing_zeros | strip_html
+            assign offer_label = offer_parts[0] | append: ' for ' | append: offer_price
+          endif
+        endif
         break
       endif
     endfor
@@ -147,7 +156,7 @@
           <span class="wac-card__img wac-card__img--front wac-card__img--empty"></span>
         {%- endif -%}
         {%- if back != blank -%}
-          <img class="wac-card__img wac-card__img--back" src="{{ back | image_url: width: 560 }}" srcset="{{ back | image_url: width: 280 }} 280w, {{ back | image_url: width: 430 }} 430w, {{ back | image_url: width: 560 }} 560w" sizes="{{ sizes | default: '278px' }}" width="{{ back.width }}" height="{{ back.height }}" alt="" loading="lazy">
+          <img class="wac-card__img wac-card__img--back" src="{{ back | image_url: width: 560 }}" srcset="{{ back | image_url: width: 280 }} 280w, {{ back | image_url: width: 430 }} 430w, {{ back | image_url: width: 560 }} 560w" sizes="{{ sizes | default: '278px' }}" width="{{ back.width }}" height="{{ back.height }}" alt="{{ back.alt | default: title | escape }}" loading="lazy">
         {%- endif -%}
       </span>
       {%- if offer_label != blank or sale_flag != blank or status_flag != blank or size_flag != blank -%}
@@ -156,7 +165,7 @@
             <span class="wac-card__flag wac-card__flag--sale">{{ sale_flag | escape }}</span>
           {%- endif -%}
           {%- if offer_label != blank -%}
-            <span class="wac-card__flag wac-card__flag--offer">{{ settings.wac_offer_prefix | escape }} {{ offer_label | escape }}</span>
+            <span class="wac-card__flag wac-card__flag--offer">{%- if settings.wac_offer_prefix != blank -%}<span class="wac-card__flag-prefix">{{ settings.wac_offer_prefix | escape }} </span>{%- endif -%}{{ offer_label | escape }}</span>
           {%- endif -%}
           {%- if status_flag != blank -%}
             <span class="wac-card__flag{% if status_sale %} wac-card__flag--sale{% endif %}">{{ status_flag | escape }}</span>
@@ -251,9 +260,9 @@
       </a>
 
       <div class="wac-card__price">
-        <span class="wac-card__price-now">{{ product.price | money }}</span>
+        <span class="wac-card__price-now">{{ product.price | money_without_trailing_zeros }}</span>
         {%- if product.compare_at_price > product.price -%}
-          <s class="wac-card__price-was">{{ product.compare_at_price | money }}</s>
+          <s class="wac-card__price-was">{{ product.compare_at_price | money_without_trailing_zeros }}</s>
         {%- endif -%}
       </div>
 

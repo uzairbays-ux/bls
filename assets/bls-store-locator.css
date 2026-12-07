@@ -46,7 +46,7 @@
   background: #fff;
   color: var(--wac-ink, #111);
   font-family: inherit;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 500;
   line-height: 1;
   cursor: pointer;
@@ -166,7 +166,7 @@
 
 .bls-stores__action {
   color: inherit;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 500;
   line-height: 1.5;
   text-decoration: underline;

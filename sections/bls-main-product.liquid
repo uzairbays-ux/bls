@@ -434,9 +434,9 @@
       {%- liquid
         assign shown_v = picked | default: first_v
       -%}
-      <span class="wac-pdp__price-now">{{ shown_v.price | money }}</span>
+      <span class="wac-pdp__price-now">{{ shown_v.price | money_without_trailing_zeros }}</span>
       {%- if shown_v.compare_at_price > shown_v.price -%}
-        <s class="wac-pdp__price-was">{{ shown_v.compare_at_price | money }}</s>
+        <s class="wac-pdp__price-was">{{ shown_v.compare_at_price | money_without_trailing_zeros }}</s>
       {%- endif -%}
     </span>
     {%- if badge != '' -%}
@@ -530,7 +530,7 @@
         <button type="button" class="wac-zoom__close" data-wac-zoom-close aria-label="Close">&#215;</button>
       </div>
       <div class="wac-zoom__stage" data-wac-zoom-stage>
-        <img class="wac-zoom__img" data-wac-zoom-img alt="">
+        <img class="wac-zoom__img" data-wac-zoom-img alt="{{ product.title | escape }}">
       </div>
       <button type="button" class="wac-zoom__nav wac-zoom__nav--prev" data-wac-zoom-prev aria-label="Previous photo">
         <svg width="12" height="20" viewBox="0 0 10 16" fill="none" aria-hidden="true"><path d="M8.5 1.5L2 8l6.5 6.5" stroke="currentColor" stroke-width="1.5"/></svg>
@@ -918,7 +918,7 @@
     <div class="wac-pdp-bar__inner">
       <div class="wac-pdp-bar__info">
         <span class="wac-pdp-bar__title">{{ title | escape }}</span>
-        <span class="wac-pdp-bar__price" data-wac-bar-price>{{ shown_v.price | money }}</span>
+        <span class="wac-pdp-bar__price" data-wac-bar-price>{{ shown_v.price | money_without_trailing_zeros }}</span>
       </div>
       {%- if color_name != blank -%}
         <div class="wac-pdp-bar__color">
@@ -942,8 +942,8 @@
             "id": {{ v.id }},
             "options": {{ v.options | json }},
             "available": {{ v.available }},
-            "price": {{ v.price | money | json }},
-            "compare": {% if v.compare_at_price > v.price %}{{ v.compare_at_price | money | json }}{% else %}null{% endif %},
+            "price": {{ v.price | money_without_trailing_zeros | json }},
+            "compare": {% if v.compare_at_price > v.price %}{{ v.compare_at_price | money_without_trailing_zeros | json }}{% else %}null{% endif %},
             "media": {% if v.featured_media %}{{ v.featured_media.id }}{% else %}null{% endif %}
           }{% unless forloop.last %},{% endunless %}
         {%- endfor -%}

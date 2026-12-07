@@ -77,6 +77,7 @@
       %}
       {%- if featured_image != blank -%}
         {% liquid
+          assign featured_alt = featured_image.alt | default: resource.title
           assign ref_image_to_transition = ''
           if settings.transition_to_main_product
             assign ref_image_to_transition = 'imagesToTransition[]'
@@ -88,6 +89,7 @@
           | image_tag:
             loading: 'lazy',
             class: 'resource-card__image',
+            alt: featured_alt,
             widths: widths,
             sizes: image_sizes,
             ref: ref_image_to_transition,

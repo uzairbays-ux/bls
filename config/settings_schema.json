@@ -2380,6 +2380,20 @@
       },
       {
         "type": "text",
+        "id": "seo_home_title",
+        "label": "Home page title",
+        "default": "British Lingerie Studio (BLS) | Bras & Lingerie in Pakistan",
+        "info": "The line shown in the browser tab and in Google for the home page. Keep it under 60 characters. Empty uses the title from Online Store > Preferences."
+      },
+      {
+        "type": "textarea",
+        "id": "seo_home_desc",
+        "label": "Home page search description",
+        "default": "Shop bras, panties, nightwear and lingerie sets from British Lingerie Studio (BLS). 12 stores in Pakistan, free delivery over Rs.9,999 and cash on delivery.",
+        "info": "Shown under the home page in Google. About 150 characters. Empty uses the description from Online Store > Preferences."
+      },
+      {
+        "type": "text",
         "id": "seo_desc_end",
         "label": "End of built search descriptions",
         "info": "Added to products and collections that have no search description of their own.",

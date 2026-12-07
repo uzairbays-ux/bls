@@ -22,7 +22,8 @@
   <div class="wac-rev__container">
     <h2 class="wac-rev__title" id="WacRevTitle-{{ section.id }}">{{ section.settings.heading | default: 'Reviews' | escape }}</h2>
 
-    <div class="wac-rev__top">
+    <div class="wac-rev__top{% if count == 0 %} wac-rev__top--empty{% endif %}">
+      {%- if count > 0 -%}
       <div class="wac-rev__snapshot">
         <h3 class="wac-rev__label">Rating snapshot</h3>
         <ul class="wac-rev__bars" role="list">
@@ -46,6 +47,7 @@
           {%- endfor -%}
         </ul>
       </div>
+      {%- endif -%}
 
       <div class="wac-rev__overall">
         <h3 class="wac-rev__label">Overall rating</h3>

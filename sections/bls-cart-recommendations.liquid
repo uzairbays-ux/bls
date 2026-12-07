@@ -20,8 +20,8 @@
             {%- endif -%}
             <span class="bls-cart-recs__name">{{ title | escape }}</span>
             <span class="bls-cart-recs__price">
-              {{- item.price | money -}}
-              {%- if item.compare_at_price > item.price %} <s>{{ item.compare_at_price | money }}</s>{% endif -%}
+              {{- item.price | money_without_trailing_zeros -}}
+              {%- if item.compare_at_price > item.price %} <s>{{ item.compare_at_price | money_without_trailing_zeros }}</s>{% endif -%}
             </span>
           </a>
         </li>

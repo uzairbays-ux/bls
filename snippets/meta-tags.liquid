@@ -28,6 +28,10 @@
   assign og_type = 'website'
   assign og_description = page_description | default: shop.description | default: shop.name
 
+  if request.page_type == 'index' and settings.bls_seo_live and settings.seo_home_title != blank
+    assign og_title = settings.seo_home_title
+  endif
+
   if request.page_type == 'product'
     assign og_type = 'product'
   elsif request.page_type == 'article'
@@ -74,12 +78,19 @@
         endcapture
       endif
     endif
+    if request.page_type == 'index' and settings.seo_home_desc != blank
+      assign built = settings.seo_home_desc
+    endif
     if built != blank
       assign seo_description = built | strip
-    else
-      assign seo_description = seo_description | truncate: 160
     endif
     assign seo_description = seo_description | strip_html | strip_newlines | strip
+    if seo_description.size > 160
+      # cut at the last whole word, not mid-word
+      assign desc_words = seo_description | truncate: 158, '' | split: ' '
+      assign desc_last = desc_words | last
+      assign seo_description = desc_words | join: ' ' | remove_last: desc_last | strip | append: '...'
+    endif
     assign og_description = seo_description | default: shop.description | default: shop.name | truncate: 200
 
     # Pages without a photo of their own still get one when shared (WhatsApp, Facebook)
@@ -121,7 +132,7 @@
   -%}
   <meta
     property="og:image"
-    content="http:{{ share_image | image_url: width: share_w, format: 'jpg' }}"
+    content="https:{{ share_image | image_url: width: share_w, format: 'jpg' }}"
   >
   <meta
     property="og:image:secure_url"
@@ -184,12 +195,36 @@
   content="{% if seo_v2 %}{{ og_description | escape_once }}{% else %}{{ og_description | escape }}{% endif %}"
 >
 
+{%- liquid
+  # The title in the browser tab and in Google. Home: the line from the theme settings. Products: the name
+  # without the "BLS - " that opens every one. The store name follows when the whole title stays short,
+  # otherwise "BLS Pakistan", so Google does not cut it off.
+  assign doc_title = page_title
+  assign doc_brand = ''
+  if seo_v2
+    if request.page_type == 'index' and settings.seo_home_title != blank
+      assign doc_title = settings.seo_home_title | escape
+    elsif request.page_type == 'product' and page_title == product.title
+      assign doc_title = product.title | remove_first: 'BLS - ' | remove_first: 'BLS-' | strip
+    endif
+    unless doc_title contains 'British Lingerie Studio'
+      assign doc_full = doc_title.size | plus: shop.name.size | plus: 3
+      if doc_full <= 65
+        assign doc_brand = shop.name
+      else
+        unless doc_title contains 'BLS'
+          assign doc_brand = 'BLS Pakistan'
+        endunless
+      endif
+    endunless
+  endif
+-%}
 <title>
-  {{ page_title }}
+  {{ doc_title }}
   {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
   {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
   {%- if seo_v2 -%}
-    {%- unless page_title contains 'British Lingerie Studio' %} &ndash; {{ shop.name }}{% endunless -%}
+    {%- if doc_brand != blank %} &ndash; {{ doc_brand }}{% endif -%}
   {%- else -%}
     {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
   {%- endif -%}

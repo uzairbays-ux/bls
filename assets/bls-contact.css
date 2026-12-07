@@ -52,7 +52,7 @@
   margin: 0 0 12px;
   color: inherit;
   font-family: var(--wac-font-sans);
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   line-height: 1.4;
   letter-spacing: 0.6px;
@@ -97,7 +97,7 @@
   display: block;
   margin-top: 2px;
   color: #6e6862;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 1.45;
 }
 
@@ -107,7 +107,7 @@
   gap: 4px 16px;
   margin: 18px 0 0;
   color: #6e6862;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   line-height: 1.5;
 }
 
@@ -147,7 +147,7 @@
 .bls-contact__label {
   display: block;
   margin-bottom: 8px;
-  font-size: calc(12px * var(--bls-fs));
+  font-size: 12px;
   font-weight: 600;
   line-height: 1.4;
   letter-spacing: 0.6px;
@@ -197,7 +197,7 @@
   background: #2b2526;
   color: #fff;
   font-family: inherit;
-  font-size: calc(13px * var(--bls-fs));
+  font-size: max(12px, calc(13px * var(--bls-fs)));
   font-weight: 600;
   line-height: 1.4;
   letter-spacing: 1px;
