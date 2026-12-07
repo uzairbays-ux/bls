@@ -66,7 +66,7 @@
         <span class="wac-coll__sort-label">Sort:</span>
         <select name="sort_by" class="wac-coll__select" data-wac-sort>
           {%- for option in collection.sort_options -%}
-            {%- if option.value == 'relevance' -%}{%- continue -%}{%- endif -%}
+            {%- if option.value == 'relevance' or option.value == 'most-relevant' -%}{%- continue -%}{%- endif -%}
             <option value="{{ option.value | escape }}"{% if option.value == sort_by %} selected{% endif %}>{{ option.name | escape }}</option>
           {%- endfor -%}
         </select>

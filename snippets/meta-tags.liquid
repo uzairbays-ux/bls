@@ -204,8 +204,15 @@
   if seo_v2
     if request.page_type == 'index' and settings.seo_home_title != blank
       assign doc_title = settings.seo_home_title | escape
-    elsif request.page_type == 'product' and page_title == product.title
-      assign doc_title = product.title | remove_first: 'BLS - ' | remove_first: 'BLS-' | strip
+    elsif request.page_type == 'product'
+      # every product name opens with "BLS - " (some with "BLS-"): the title starts with the product itself
+      assign title_start = doc_title | slice: 0, 6
+      assign title_start_short = doc_title | slice: 0, 4
+      if title_start == 'BLS - '
+        assign doc_title = doc_title | remove_first: 'BLS - ' | strip
+      elsif title_start_short == 'BLS-'
+        assign doc_title = doc_title | remove_first: 'BLS-' | strip
+      endif
     endif
     unless doc_title contains 'British Lingerie Studio'
       assign doc_full = doc_title.size | plus: shop.name.size | plus: 3
