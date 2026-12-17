@@ -590,7 +590,8 @@
 .wac-hero__slide {
   position: relative;
   flex: 0 0 100%;
-  min-height: var(--wac-hero-h-desktop, 800px);
+  /* audit 18 (17 Dec 2026): never taller than the screen below the header (about 145px), so a 900px screen shows the hero's bottom edge; never below 520px */
+  min-height: min(var(--wac-hero-h-desktop, 800px), max(520px, calc(100vh - 160px)));
   display: flex;
   align-items: center;
 }

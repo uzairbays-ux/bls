@@ -26,6 +26,8 @@
               <ul class="wac-footer__menu" role="list">
                 {%- if block.type == 'menu' -%}
                   {%- for link in block.settings.menu.links -%}
+                    {%- comment -%} audit 12 (17 Dec 2026): the Fitting Room has its own footer column (Find Your Fit), so the menu column skips it {%- endcomment -%}
+                    {%- if link.url contains '/pages/the-perfect-fit' -%}{%- continue -%}{%- endif -%}
                     <li class="wac-footer__item"><a class="wac-footer__link" href="{{ link.url }}">{{ link.title | strip | escape }}</a></li>
                   {%- endfor -%}
                 {%- else -%}

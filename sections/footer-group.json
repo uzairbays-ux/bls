@@ -30,12 +30,8 @@
             "url_1": "/pages/about-us",
             "label_2": "Store Locator",
             "url_2": "/pages/store-locator",
-            "label_3": "Bundles",
-            "url_3": "/collections/bundles",
-            "label_4": "Contact Us",
-            "url_4": "/pages/contact",
-            "label_5": "Reviews",
-            "url_5": "/pages/reviews"
+            "label_3": "Reviews",
+            "url_3": "/pages/reviews"
           }
         },
         "col_support": {
