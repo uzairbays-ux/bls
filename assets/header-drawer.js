@@ -33,7 +33,10 @@ class HeaderDrawer extends Component {
   #onKeyUp = (event) => {
     if (event.key !== 'Escape') return;
 
-    this.#close(this.#getDetailsElement(event));
+    // the nearest level that is open: with focus on a row such as "Bras", its own (closed)
+    // section would otherwise be "closed" and nothing would happen
+    const open = event.target instanceof Element ? event.target.closest('details[open]') : null;
+    this.#close(open instanceof HTMLDetailsElement ? open : this.refs.details);
   };
 
   /**
