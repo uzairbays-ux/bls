@@ -113,12 +113,9 @@
     <div class="wac-footer__info-wrap">
       <p class="wac-footer__copyright">
         &copy; {{ year }} {{ shop.name | escape }}. All Rights Reserved
-        {%- comment -%} Off until these policies are written in Settings > Policies {%- endcomment -%}
+        {%- comment -%} Policy links on since 17 Dec 2026, when the four policies were written. One line, so no stray spaces before the separators. {%- endcomment -%}
         {%- if section.settings.show_policy_links -%}
-          <span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/privacy-policy' | replace: '//', '/' }}">Privacy</a>
-          <span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/terms-of-service' | replace: '//', '/' }}">Terms</a>
-          <span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/refund-policy' | replace: '//', '/' }}">Refunds</a>
-          <span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/shipping-policy' | replace: '//', '/' }}">Shipping</a>
+          <span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/privacy-policy' | replace: '//', '/' }}">Privacy</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/terms-of-service' | replace: '//', '/' }}">Terms</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/refund-policy' | replace: '//', '/' }}">Refunds</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/shipping-policy' | replace: '//', '/' }}">Shipping</a>
         {%- endif -%}
       </p>
     </div>
