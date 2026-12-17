@@ -122,7 +122,9 @@
           if (wrap && getComputedStyle(wrap).display !== 'none') {
             seenOpen++;
             if (seenOpen >= 2) {
-              wrap.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              // the form is taller than a screen: show its top (the star rating) just under the sticky bars
+              var y = wrap.getBoundingClientRect().top + window.pageYOffset - 110;
+              window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
               return;
             }
           } else {
