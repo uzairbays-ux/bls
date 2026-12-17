@@ -29,18 +29,27 @@
   endfor
   assign card_ids = cards | split: ','
   assign desc = collection.description | strip_html | strip
+  # an offer collection ("3 for 9500") is titled like the offer on its cards: "Buy any 3 for Rs.9,500"
+  capture shown_title
+    render 'bls-offer-title', title: collection.title
+  endcapture
+  assign plain_title = collection.title | escape
+  assign crumb_title = shown_title | downcase
+  if shown_title != plain_title
+    assign crumb_title = crumb_title | replace: 'rs.', 'Rs.'
+  endif
 -%}
 <section class="wac-colhead" data-wac-colhead>
   <div class="wac-colhead__container">
     <nav class="wac-colhead__breadcrumb" aria-label="Breadcrumb">
       <a class="wac-colhead__crumb" href="{{ routes.root_url }}">Home</a>
       <span class="wac-colhead__sep" aria-hidden="true">/</span>
-      <span class="wac-colhead__current" aria-current="page">{{ collection.title | downcase | escape }}</span>
+      <span class="wac-colhead__current" aria-current="page">{{ crumb_title }}</span>
     </nav>
 
     <div class="wac-colhead__head">
       <div class="wac-colhead__text">
-        <h1 class="wac-colhead__title">{{ collection.title | escape }}</h1>
+        <h1 class="wac-colhead__title">{{ shown_title }}</h1>
         {%- if section.settings.show_description and desc != blank -%}
           {%- liquid
             assign first_p = collection.description | split: '</p>' | first | strip_html | strip

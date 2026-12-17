@@ -213,6 +213,15 @@
       elsif title_start_short == 'BLS-'
         assign doc_title = doc_title | remove_first: 'BLS-' | strip
       endif
+    elsif request.page_type == 'collection' and collection
+      # an offer collection ("3 for 9500") is titled like the offer on its cards: "Buy any 3 for Rs.9,500"
+      capture offer_title
+        render 'bls-offer-title', title: collection.title
+      endcapture
+      assign plain_title = collection.title | escape
+      if offer_title != plain_title
+        assign doc_title = offer_title
+      endif
     endif
     unless doc_title contains 'British Lingerie Studio'
       assign doc_full = doc_title.size | plus: shop.name.size | plus: 3

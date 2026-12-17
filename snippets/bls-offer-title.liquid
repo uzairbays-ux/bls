@@ -1,0 +1,28 @@
+{%- doc -%}
+  Prints an offer collection's title the way the product cards print the offer: "3 for 9500" becomes
+  "Buy any 3 for Rs.9,500" (the first words come from the theme setting "Offer label first line").
+  Any other title is printed as it is. The output is escaped.
+
+  @param {string} title - the collection title
+{%- enddoc -%}
+{%- liquid
+  assign out = title | escape
+  assign parts = title | split: ' for '
+  if parts.size == 2
+    assign n = parts[0] | strip
+    assign amount = parts[1] | strip | remove: ','
+    assign n_num = n | plus: 0
+    assign amount_num = amount | plus: 0
+    assign n_check = n_num | append: ''
+    assign amount_check = amount_num | append: ''
+    if n_num > 0 and amount_num > 0 and n_check == n and amount_check == amount
+      assign price = amount_num | times: 100 | money_without_trailing_zeros | strip_html
+      assign out = n | append: ' for ' | append: price
+      if settings.wac_offer_prefix != blank
+        assign prefix = settings.wac_offer_prefix | escape
+        assign out = prefix | append: ' ' | append: out
+      endif
+    endif
+  endif
+  echo out
+-%}

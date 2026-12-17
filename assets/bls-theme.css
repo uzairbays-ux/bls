@@ -4345,6 +4345,11 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
   text-decoration: none;
 }
 
+/* "Rs." keeps its own case inside capitalised labels (offer pills, the offer bar), like every other price */
+.bls-rs {
+  text-transform: none;
+}
+
 /* ===== Wishlist + share (assets/bls-wishlist.js) =================== */
 .wac-wish-btn {
   display: inline-flex;

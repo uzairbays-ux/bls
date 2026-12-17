@@ -338,6 +338,30 @@
             "title": "Panty Sets",
             "show_on": "bundles,bundle"
           }
+        },
+        "cat_o1": {
+          "type": "category",
+          "settings": {
+            "collection": "3-for-9500",
+            "title": "Any 3 bras for Rs.9,500",
+            "show_on": "bundles,bundle,3-for-9500,3-for-7500,3-for-4500"
+          }
+        },
+        "cat_o2": {
+          "type": "category",
+          "settings": {
+            "collection": "3-for-7500",
+            "title": "Any 3 bras for Rs.7,500",
+            "show_on": "bundles,bundle,3-for-9500,3-for-7500,3-for-4500"
+          }
+        },
+        "cat_o3": {
+          "type": "category",
+          "settings": {
+            "collection": "3-for-4500",
+            "title": "Any 3 slips & camis for Rs.4,500",
+            "show_on": "bundles,bundle,3-for-9500,3-for-7500,3-for-4500"
+          }
         }
       },
       "block_order": [
@@ -376,6 +400,9 @@
         "cat_s6",
         "cat_a1",
         "cat_a2",
+        "cat_o1",
+        "cat_o2",
+        "cat_o3",
         "cat_b1",
         "cat_b2"
       ],

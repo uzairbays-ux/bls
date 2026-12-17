@@ -147,16 +147,16 @@
         "msg_shipping": {
           "type": "message",
           "settings": {
-            "text": "FREE SHIPPING ON ORDERS ABOVE RS.9,999",
-            "text_mobile": "FREE SHIPPING ABOVE RS.9,999",
+            "text": "FREE SHIPPING ON ORDERS ABOVE Rs.9,999",
+            "text_mobile": "FREE SHIPPING ABOVE Rs.9,999",
             "details_label": ""
           }
         },
         "msg_rewards": {
           "type": "message",
           "settings": {
-            "text": "BRA BUNDLES: BUY 3 FOR RS.7,500",
-            "text_mobile": "3 BRAS FOR RS.7,500",
+            "text": "BRA BUNDLES: BUY 3 FOR Rs.7,500",
+            "text_mobile": "3 BRAS FOR Rs.7,500",
             "details_label": "SHOP",
             "link": "/collections/3-for-7500"
           }
@@ -164,8 +164,8 @@
         "msg_sale": {
           "type": "message",
           "settings": {
-            "text": "SLIPS & CAMIS: BUY 3 FOR RS.4,500",
-            "text_mobile": "3 SLIPS & CAMIS FOR RS.4,500",
+            "text": "SLIPS & CAMIS: BUY 3 FOR Rs.4,500",
+            "text_mobile": "3 SLIPS & CAMIS FOR Rs.4,500",
             "details_label": "SHOP",
             "link": "/collections/3-for-4500"
           }
@@ -173,8 +173,8 @@
         "msg_9500": {
           "type": "message",
           "settings": {
-            "text": "BRAS: BUY ANY 3 FOR RS.9,500",
-            "text_mobile": "3 BRAS FOR RS.9,500",
+            "text": "BRAS: BUY ANY 3 FOR Rs.9,500",
+            "text_mobile": "3 BRAS FOR Rs.9,500",
             "details_label": "SHOP",
             "link": "/collections/3-for-9500"
           }
@@ -183,8 +183,8 @@
           "type": "message",
           "disabled": true,
           "settings": {
-            "text": "PANTIES: BUY ANY 3 FOR RS.3,500",
-            "text_mobile": "3 PANTIES FOR RS.3,500",
+            "text": "PANTIES: BUY ANY 3 FOR Rs.3,500",
+            "text_mobile": "3 PANTIES FOR Rs.3,500",
             "details_label": "SHOP",
             "link": "/collections/3-for-3500"
           }

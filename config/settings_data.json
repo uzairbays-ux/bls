@@ -80,6 +80,7 @@
     "variant_button_radius": 14,
     "variant_button_width": "equal-width-buttons",
     "wac_offer_show": true,
+    "wac_free_ship_threshold": 10000,
     "bls_seo_live": true,
     "seo_share_image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
     "seo_desc_end": "Free delivery over Rs.9,999, cash on delivery across Pakistan.",

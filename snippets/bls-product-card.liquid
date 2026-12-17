@@ -165,7 +165,7 @@
             <span class="wac-card__flag wac-card__flag--sale">{{ sale_flag | escape }}</span>
           {%- endif -%}
           {%- if offer_label != blank -%}
-            <span class="wac-card__flag wac-card__flag--offer">{%- if settings.wac_offer_prefix != blank -%}<span class="wac-card__flag-prefix">{{ settings.wac_offer_prefix | escape }} </span>{%- endif -%}{{ offer_label | escape }}</span>
+            <span class="wac-card__flag wac-card__flag--offer">{%- if settings.wac_offer_prefix != blank -%}<span class="wac-card__flag-prefix">{{ settings.wac_offer_prefix | escape }} </span>{%- endif -%}{{ offer_label | escape | replace: 'Rs.', '<span class="bls-rs">Rs.</span>' }}</span>
           {%- endif -%}
           {%- if status_flag != blank -%}
             <span class="wac-card__flag{% if status_sale %} wac-card__flag--sale{% endif %}">{{ status_flag | escape }}</span>

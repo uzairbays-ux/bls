@@ -17,8 +17,30 @@
       }
       return all[0] || null;
     }
+    // The app writes "Buy 3 for Rs.9500": print it like the offer on the product cards, "Buy any 3 for Rs.9,500",
+    // with "Rs." kept as written inside the capitalised bar
+    var prefix = {{ settings.wac_offer_prefix | default: 'Buy' | json }};
+    function tidy(bar) {
+      var lines = bar.querySelectorAll('.saso-notification p');
+      for (var i = 0; i < lines.length; i++) {
+        var p = lines[i];
+        if (p.getAttribute('data-wac-tidy') === p.textContent) continue;
+        var m = p.textContent.match(/^\s*buy\s+(?:any\s+)?(\d+)\s+for\s+rs\.?\s*([\d,]+)\s*$/i);
+        if (!m) continue;
+        var amount = Number(m[2].replace(/,/g, '')).toLocaleString('en-US');
+        p.innerHTML = '';
+        p.appendChild(document.createTextNode(prefix + ' ' + m[1] + ' for '));
+        var rs = document.createElement('span');
+        rs.className = 'bls-rs';
+        rs.textContent = 'Rs.';
+        p.appendChild(rs);
+        p.appendChild(document.createTextNode(amount));
+        p.setAttribute('data-wac-tidy', p.textContent);
+      }
+    }
     function place() {
       var bar = document.getElementById('saso-notifications');
+      if (bar) tidy(bar);
       var title = visibleTitle();
       if (!bar || !title) return;
       var block = title.closest('.text-block') || title;
