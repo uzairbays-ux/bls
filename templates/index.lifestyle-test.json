@@ -1920,7 +1920,7 @@
         "tile_height_mobile": 400,
         "mobile_layout": "swipe",
         "gap": 8,
-        "shade": 55
+        "shade": 70
       }
     }
   },
