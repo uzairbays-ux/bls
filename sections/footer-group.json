@@ -45,7 +45,7 @@
             "label_1": "Track Your Order",
             "url_1": "/pages/track-your-order",
             "label_2": "Return Policy",
-            "url_2": "/pages/return-policy",
+            "url_2": "/policies/refund-policy",
             "label_3": "Contact Us",
             "url_3": "/pages/contact"
           }
@@ -89,7 +89,9 @@
         "col_fit",
         "col_signup"
       ],
-      "settings": {}
+      "settings": {
+        "show_policy_links": true
+      }
     }
   },
   "order": [
