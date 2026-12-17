@@ -24,12 +24,12 @@
         {{ block.shopify_attributes }}
       >
         <span class="wac-promo__text wac-promo__text--desktop">
-          {{- block.settings.text -}}
+          {{- block.settings.text | replace: 'Rs.', '<span class="bls-rs">Rs.</span>' -}}
           {%- if block.settings.details_label != blank -%}
             <span class="wac-promo__details">{{ block.settings.details_label }}</span>
           {%- endif -%}
         </span>
-        <span class="wac-promo__text wac-promo__text--mobile">{{ mobile_text }}</span>
+        <span class="wac-promo__text wac-promo__text--mobile">{{ mobile_text | replace: 'Rs.', '<span class="bls-rs">Rs.</span>' }}</span>
       </{{ tag }}>
     {%- endfor -%}
   </div>
