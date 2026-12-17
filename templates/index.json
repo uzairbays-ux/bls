@@ -45,7 +45,6 @@
             "whole_image": false,
             "whole_bg": "#ffffff",
             "image_mobile_asset": "",
-            "video_mobile": "shopify://files/videos/satin-reel.mp4",
             "position": "right",
             "text_align": "left",
             "preheader": "<strong>NEW</strong> SATIN SECRETS",
@@ -56,7 +55,8 @@
             "heading_weight": "400",
             "text": "",
             "button_label": "SHOP SATIN SECRETS",
-            "button_link": "/collections/satin-secrets"
+            "button_link": "/collections/satin-secrets",
+            "image_mobile": "shopify://shop_images/Rosy_Bra.png"
           }
         },
         "slide_2": {
