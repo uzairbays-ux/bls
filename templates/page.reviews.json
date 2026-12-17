@@ -1,0 +1,31 @@
+{
+  "sections": {
+    "main": {
+      "type": "bls-all-reviews",
+      "settings": {
+        "heading": "",
+        "intro": "<p>Real reviews from BLS customers, of our store and of the products they bought.</p>",
+        "store_heading": "Review our store",
+        "store_text": "Tell us about shopping with BLS: ordering, delivery, packaging and our stores.",
+        "store_button": "Write a store review",
+        "product_heading": "Review a product you bought",
+        "product_text": "Search by name or style number, then rate it on its page.",
+        "search_placeholder": "e.g. Pinkie or BLSD09",
+        "show_first": "product",
+        "products_heading": "Most reviewed",
+        "products_text": "The styles our customers write about most.",
+        "products": [
+          "bls92922017-skin",
+          "blsd09-white",
+          "blsmc01-skin",
+          "blst01-pink",
+          "blsd03-burgundy",
+          "blscn91242-skin",
+          "blsv01-cherry",
+          "blsaupd04-piony"
+        ]
+      }
+    }
+  },
+  "order": ["main"]
+}

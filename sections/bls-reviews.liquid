@@ -64,7 +64,7 @@
         {%- endif -%}
       </div>
 
-      <div class="wac-rev__write">
+      <div class="wac-rev__write" id="write-review">
         <h3 class="wac-rev__label">Review this product</h3>
         <div class="wac-rev__pick" role="group" aria-label="Choose a star rating">
           {%- for n in (1..5) -%}
@@ -93,18 +93,31 @@
   (function () {
     if (window.wacReviews) return;
     window.wacReviews = true;
-    // our buttons open Judge.me's own form (its link stays in the widget, hidden)
+    // our buttons open Judge.me's own form (its link stays in the widget, hidden). Judge.me's link
+    // toggles the form, so it is only clicked while the form is closed.
+    function openForm(section) {
+      var link = section && section.querySelector('.jdgm-write-rev-link');
+      if (!link) return false;
+      var wrap = section.querySelector('.jdgm-form-wrapper');
+      if (!wrap || getComputedStyle(wrap).display === 'none') link.click();
+      var form = section.querySelector('.jdgm-form-wrapper, .jdgm-form');
+      (form || link).scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return true;
+    }
     document.addEventListener('click', function (e) {
       var btn = e.target.closest('[data-wac-rev-write]');
       if (!btn) return;
-      var section = btn.closest('.wac-rev');
-      var link = section && section.querySelector('.jdgm-write-rev-link');
-      if (link) {
-        link.click();
-        var form = section.querySelector('.jdgm-form-wrapper, .jdgm-form');
-        (form || link).scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
+      openForm(btn.closest('.wac-rev'));
     });
+    // /products/...#write-review (from the Reviews page): open the form once Judge.me has set up its widget
+    if (location.hash === '#write-review') {
+      var tries = 0;
+      (function wait() {
+        var widget = document.getElementById('judgeme_product_reviews');
+        if (widget && widget.classList.contains('jdgm--done-setup-widget') && openForm(widget.closest('.wac-rev'))) return;
+        if (++tries < 60) setTimeout(wait, 250);
+      })();
+    }
   })();
 </script>
 {%- endif -%}
