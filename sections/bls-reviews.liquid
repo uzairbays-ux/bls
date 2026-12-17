@@ -122,9 +122,20 @@
           if (wrap && getComputedStyle(wrap).display !== 'none') {
             seenOpen++;
             if (seenOpen >= 2) {
-              // the form is taller than a screen: show its top (the star rating) just under the sticky bars
-              var y = wrap.getBoundingClientRect().top + window.pageYOffset - 110;
-              window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+              // the form is taller than a screen: show its top (the star rating) just under the sticky bars.
+              // Content above it (recommendations, photos) can still load and push it down, so keep it in
+              // place for a few seconds, unless the customer starts scrolling.
+              var moved = false;
+              ['wheel', 'touchstart', 'keydown'].forEach(function (name) {
+                window.addEventListener(name, function () { moved = true; }, { once: true, passive: true });
+              });
+              var n = 0;
+              (function keep() {
+                if (moved || ++n > 12) return;
+                var top = wrap.getBoundingClientRect().top;
+                if (top < 60 || top > 220) window.scrollTo(0, Math.max(0, top + window.pageYOffset - 110));
+                setTimeout(keep, 400);
+              })();
               return;
             }
           } else {
