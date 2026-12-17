@@ -3,8 +3,8 @@
     "hero": {
       "type": "bls-fit-hero",
       "settings": {
-        "image": "shopify://shop_images/main_banner_900_x_640.webp",
-        "image_position": "center center",
+        "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.32.10.jpg",
+        "image_position": "center top",
         "background": "#f2ede9",
         "heading": "About <em>Us</em>",
         "text": "<p>Since 2015, we take pride in our diverse curated selection of lingerie to bring you the best selection of comfort, beauty, and fit. At British Lingerie Studio, we have developed an environment where you can be completely yourself. A mental condition in which the external universe melts and your internal voice dominates over.</p><p>We have quickly become a trusted brand due to our excellent and exquisite quality, as well as our diverse range. Not only that, but BLS is presently one of the fastest-growing lingerie brands, recognized for quality, comfort, and style. Whatever we create is designed to help you feel comfortable and stunningly pretty - to provide you with something that complements rather than disturbs.</p><p><strong>Comfort Starts Here</strong></p>",
@@ -17,7 +17,7 @@
     "fabricate": {
       "type": "bls-image-text",
       "settings": {
-        "image": "shopify://shop_images/802_x802_2.webp",
+        "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.23.40.jpg",
         "image_asset": "",
         "image_mobile_asset": "",
         "image_position": "left",
@@ -37,7 +37,7 @@
     "embrace": {
       "type": "bls-image-text",
       "settings": {
-        "image": "shopify://shop_images/802_x802_72c3e605-ea09-4a3d-9b4b-90fcbdc9c2fd.webp",
+        "image": "shopify://shop_images/WhatsApp_Image_2026-11-03_at_16.15.57.jpg",
         "image_asset": "",
         "image_mobile_asset": "",
         "image_position": "right",
