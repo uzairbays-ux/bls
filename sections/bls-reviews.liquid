@@ -109,13 +109,28 @@
       if (!btn) return;
       openForm(btn.closest('.wac-rev'));
     });
-    // /products/...#write-review (from the Reviews page): open the form once Judge.me has set up its widget
+    // /products/...#write-review (from the Reviews page): open the form once Judge.me has set up its widget.
+    // Judge.me marks the widget ready a little before its form answers clicks, so keep trying until the
+    // form has stayed open on two checks in a row.
     if (location.hash === '#write-review') {
       var tries = 0;
+      var seenOpen = 0;
       (function wait() {
         var widget = document.getElementById('judgeme_product_reviews');
-        if (widget && widget.classList.contains('jdgm--done-setup-widget') && openForm(widget.closest('.wac-rev'))) return;
-        if (++tries < 60) setTimeout(wait, 250);
+        if (widget && widget.classList.contains('jdgm--done-setup-widget')) {
+          var wrap = widget.querySelector('.jdgm-form-wrapper');
+          if (wrap && getComputedStyle(wrap).display !== 'none') {
+            seenOpen++;
+            if (seenOpen >= 2) {
+              wrap.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              return;
+            }
+          } else {
+            seenOpen = 0;
+            openForm(widget.closest('.wac-rev'));
+          }
+        }
+        if (++tries < 40) setTimeout(wait, 400);
       })();
     }
   })();
