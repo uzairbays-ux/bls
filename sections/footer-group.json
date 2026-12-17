@@ -33,7 +33,9 @@
             "label_3": "Bundles",
             "url_3": "/collections/bundles",
             "label_4": "Contact Us",
-            "url_4": "/pages/contact"
+            "url_4": "/pages/contact",
+            "label_5": "Reviews",
+            "url_5": "/pages/reviews"
           }
         },
         "col_support": {
