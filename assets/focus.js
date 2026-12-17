@@ -12,7 +12,17 @@ function getFocusableElements(container) {
     container.querySelectorAll(
       "summary, a[href], button:enabled, [tabindex]:not([tabindex^='-']), [draggable], area, input:not([type=hidden]):enabled, select:enabled, textarea:enabled, object, iframe"
     )
-  );
+  ).filter(isShown);
+}
+
+/**
+ * Whether an element is on screen and can take focus. On phones the header's own menu button is
+ * hidden (the bottom bar opens the menu), so it must not be the place the trap sends focus.
+ * @param {Element} el
+ */
+function isShown(el) {
+  if (typeof el.checkVisibility === 'function') return el.checkVisibility({ visibilityProperty: true });
+  return el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden';
 }
 
 /**
@@ -70,6 +80,8 @@ export function trapFocus(container) {
 
   // Finally, put focus where you want it.
   container.focus();
+  // opened from outside (the bottom bar on phones): move focus into the drawer
+  if (!container.contains(document.activeElement)) first?.focus();
 }
 
 /**
