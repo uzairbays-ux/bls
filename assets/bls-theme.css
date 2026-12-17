@@ -9022,4 +9022,12 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
     position: absolute;
     inset: -5px;
   }
+
+  /* footer policy links (Privacy, Terms, Refunds, Shipping): 44px tall to tap */
+  .wac-footer__copyright a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 4px;
+  }
 }
