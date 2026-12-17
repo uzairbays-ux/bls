@@ -79,6 +79,13 @@
     "variant_button_border_width": 1,
     "variant_button_radius": 14,
     "variant_button_width": "equal-width-buttons",
+    "wac_offer_show": true,
+    "bls_seo_live": true,
+    "seo_share_image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
+    "seo_desc_end": "Free delivery over Rs.9,999, cash on delivery across Pakistan.",
+    "seo_instagram": "https://www.instagram.com/blsukofficial",
+    "seo_facebook": "https://www.facebook.com/blsukofficial/",
+    "seo_noindex": "copy-of-store-locator, copy-of-breast-shape, home-page-2, avada-best-sellers, bls-catalog, non-discount, top-picks",
     "content_for_index": [],
     "blocks": {
       "14060646107696862457": {
@@ -102,6 +109,16 @@
       "6023461868751542726": {
         "type": "shopify://apps/bsure-checkout-rules/blocks/embed/01dc9f18-0935-422b-a3f7-3d2458585368",
         "disabled": false,
+        "settings": {}
+      },
+      "2567389343055140935": {
+        "type": "shopify://apps/microsoft-clarity/blocks/clarity_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
+        "disabled": false,
+        "settings": {}
+      },
+      "2200952712151285029": {
+        "type": "shopify://apps/microsoft-clarity/blocks/brandAgents_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
+        "disabled": true,
         "settings": {}
       }
     },
@@ -574,14 +591,7 @@
           "selected_variant_hover_border_color": "#1a1a1a"
         }
       }
-    },
-    "bls_seo_live": true,
-    "seo_share_image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
-    "seo_desc_end": "Free delivery over Rs.9,999, cash on delivery across Pakistan.",
-    "seo_instagram": "https://www.instagram.com/blsukofficial",
-    "seo_facebook": "https://www.facebook.com/blsukofficial/",
-    "seo_noindex": "copy-of-store-locator, copy-of-breast-shape, home-page-2, avada-best-sellers, bls-catalog, non-discount, top-picks",
-    "wac_offer_show": true
+    }
   },
   "presets": {
     "Horizon": {
