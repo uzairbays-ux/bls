@@ -46,13 +46,24 @@
       search: ['.header-section search-button button, .header-section .search-action button', '/search'],
       cart: ['.header-section cart-drawer-component button.header-actions__action', '/cart']
     };
+    var lastButton = null;
     document.addEventListener('click', function (e) {
       var b = e.target.closest('[data-bls-bnav-open]');
       if (!b) return;
+      lastButton = b;
       var t = targets[b.getAttribute('data-bls-bnav-open')];
       var el = t && document.querySelector(t[0]);
       if (el) el.click(); else if (t) window.location.href = t[1];
     });
+    // the header's own menu button is hidden on phones, so the drawer cannot hand focus back to it
+    document.addEventListener('toggle', function (e) {
+      var d = e.target;
+      if (!lastButton || d.id !== 'Details-menu-drawer-container' || d.open) return;
+      setTimeout(function () {
+        var a = document.activeElement;
+        if (!a || a === document.body || !a.offsetParent) lastButton.focus();
+      }, 400);
+    }, true);
     function setCount(n) {
       document.querySelectorAll('[data-bls-bnav-cart]').forEach(function (el) {
         el.textContent = n > 0 ? String(n) : '';

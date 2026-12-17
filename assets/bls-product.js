@@ -348,6 +348,13 @@ class BlsProduct {
   }
 
   /** Grey out the buttons that cannot make an available variant with the other picks. */
+  // a size that is sold out keeps its crossed-out look and is read out as "34B, sold out"
+  markSize(input, ok) {
+    input.nextElementSibling.classList.toggle('is-unavailable', !ok);
+    if (ok) input.removeAttribute('aria-label');
+    else input.setAttribute('aria-label', input.value + ', sold out');
+  }
+
   updateAvailability(values) {
     const { colorIndex, sizeIndex, split, variants } = this.data;
     const fits = (v, skip) =>
@@ -361,20 +368,20 @@ class BlsProduct {
           const s = String(v.options[sizeIndex]).toUpperCase();
           return fits(v, sizeIndex) && s.slice(0, 2) === input.value && (!cup || s.slice(2) === cup);
         });
-        input.nextElementSibling.classList.toggle('is-unavailable', !ok);
+        this.markSize(input, ok);
       });
       this.el.querySelectorAll('[data-wac-cup]').forEach((input) => {
         const ok = variants.some((v) => {
           const s = String(v.options[sizeIndex]).toUpperCase();
           return fits(v, sizeIndex) && s.slice(2) === input.value && (!band || s.slice(0, 2) === band);
         });
-        input.nextElementSibling.classList.toggle('is-unavailable', !ok);
+        this.markSize(input, ok);
       });
     }
     this.el.querySelectorAll('[data-wac-option]').forEach((input) => {
       const i = Number(input.dataset.wacOption);
       const ok = variants.some((v) => fits(v, i) && String(v.options[i]) === input.value);
-      input.nextElementSibling.classList.toggle('is-unavailable', !ok);
+      this.markSize(input, ok);
     });
     if (colorIndex > -1 && this.data.multiColor) {
       this.el.querySelectorAll('[data-wac-color]').forEach((b) => {

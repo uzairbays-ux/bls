@@ -19,7 +19,7 @@
         {%- when 'menu' or 'links' -%}
           <details class="wac-footer__block wac-footer__block--menu" open {{ block.shopify_attributes }}>
             <summary class="wac-footer__header">
-              <h3 class="wac-footer__heading">{{ block.settings.heading | escape }}</h3>
+              <h2 class="wac-footer__heading">{{ block.settings.heading | escape }}</h2>
               <span class="wac-footer__toggle" aria-hidden="true"><span class="wac-footer__plus">+</span><span class="wac-footer__minus">&minus;</span></span>
             </summary>
             <div class="wac-footer__content">
@@ -47,7 +47,7 @@
         {%- when 'signup' -%}
           <div class="wac-footer__block wac-footer__block--signup" {{ block.shopify_attributes }}>
             {%- if block.settings.heading != blank -%}
-              <h3 class="wac-footer__heading wac-footer__heading--signup">{{ block.settings.heading | escape }}</h3>
+              <h2 class="wac-footer__heading wac-footer__heading--signup">{{ block.settings.heading | escape }}</h2>
             {%- endif -%}
             <div class="wac-footer__signup">
               {%- form 'customer', class: 'wac-footer__form' -%}

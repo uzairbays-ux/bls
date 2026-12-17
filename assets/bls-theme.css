@@ -1605,7 +1605,7 @@
   margin: 10px 0 4px;
   font-size: 12px;
   line-height: 19.8px;
-  color: #949494;
+  color: #707070;
 }
 
 .wac-card__title {
@@ -1627,7 +1627,7 @@
 }
 
 .wac-card__price-was {
-  color: #949494;
+  color: #707070;
   font-size: calc(14px * var(--bls-fs));
 }
 
@@ -3285,7 +3285,7 @@ html.wac-drawer-open {
 
 .wac-pdp__price-was {
   font-size: calc(16px * var(--bls-fs));
-  color: #939393;
+  color: #707070;
 }
 
 .wac-pdp__flag {
@@ -3307,7 +3307,7 @@ html.wac-drawer-open {
   line-height: 19.8px;
   letter-spacing: 0.5px;
   text-transform: uppercase;
-  color: #939393;
+  color: #707070;
 }
 
 /* options */
@@ -3476,7 +3476,7 @@ html.wac-drawer-open {
 }
 
 .wac-pdp__radio:focus-visible + label {
-  outline: 1px solid #000;
+  outline: 2px solid #000;
   outline-offset: 2px;
 }
 
@@ -4020,7 +4020,7 @@ button.wac-pdp__feature-head {
 }
 
 .wac-pcard__price s {
-  color: #939393;
+  color: #707070;
 }
 
 .wac-pcard__actions {
@@ -5286,7 +5286,7 @@ html.wac-header-hidden .wac-pdp--sticky .wac-pdp__gallery {
 }
 
 .cart-items__variant-name {
-  color: #999;
+  color: #707070;
 }
 
 .cart-items__unit-price-wrapper {
@@ -7895,7 +7895,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 40%);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.25) 22%, rgba(0, 0, 0, 0) 45%);
   pointer-events: none;
 }
 
@@ -8429,7 +8429,7 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
 }
 
 .bls-cart-recs__price s {
-  color: #949494;
+  color: #707070;
   font-weight: 400;
 }
 
@@ -9030,4 +9030,24 @@ html:not(.wac-header-hidden) .wac-pdp-bar {
     min-height: 44px;
     padding: 0 4px;
   }
+}
+
+/* ==========================================================================
+   Accessibility, 17 Dec 2026
+   ========================================================================== */
+
+/* Judge.me review widgets: the app's own colours put white text on the blush button (1.4:1) and
+   light grey counts (4.2:1); dark text on blush and a darker grey read clearly. The app sets these
+   as inline variables, so the overrides need !important. */
+[style*='--jm-review-widget-button-text-color'] {
+  --jm-review-widget-button-text-color: #1a1a1a !important;
+  --jm-review-widget-lighter-text-color: #666 !important;
+}
+
+[style*='--jm-review-widget-form-button-text-color'] {
+  --jm-review-widget-form-button-text-color: #1a1a1a !important;
+}
+
+.jm-button.jm-button--primary {
+  --jm-btn-color: #1a1a1a;
 }

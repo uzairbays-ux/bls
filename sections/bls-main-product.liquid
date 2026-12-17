@@ -596,10 +596,10 @@
             {%- if is_size and split_sizes -%}
               <div class="wac-pdp__option" data-wac-band-group>
                 <div class="wac-pdp__option-head">
-                  <h2 class="wac-pdp__label"><strong>{{ ss.band_label | escape }}:</strong> <span data-wac-picked-label>{{ picked_band }}</span></h2>
+                  <h2 class="wac-pdp__label" id="{{ section.id }}-label-band"><strong>{{ ss.band_label | escape }}:</strong> <span data-wac-picked-label>{{ picked_band }}</span></h2>
                   {{ size_guide }}
                 </div>
-                <ul class="wac-pdp__sizes" role="list">
+                <ul class="wac-pdp__sizes" role="radiogroup" aria-labelledby="{{ section.id }}-label-band">
                   {%- for b in band_list -%}
                     {%- liquid
                       assign ok = false
@@ -611,16 +611,16 @@
                         endif
                       endfor
                     -%}
-                    <li class="wac-pdp__size">
-                      <input type="radio" class="wac-pdp__radio" id="{{ section.id }}-band-{{ b }}" name="{{ section.id }}-band" value="{{ b }}" data-wac-band{% if b == picked_band %} checked{% endif %}>
+                    <li class="wac-pdp__size" role="none">
+                      <input type="radio" class="wac-pdp__radio" id="{{ section.id }}-band-{{ b }}" name="{{ section.id }}-band" value="{{ b }}" data-wac-band{% if b == picked_band %} checked{% endif %}{% unless ok %} aria-label="{{ b }}, sold out"{% endunless %}>
                       <label for="{{ section.id }}-band-{{ b }}"{% unless ok %} class="is-unavailable"{% endunless %}>{{ b }}</label>
                     </li>
                   {%- endfor -%}
                 </ul>
               </div>
               <div class="wac-pdp__option" data-wac-cup-group>
-                <h2 class="wac-pdp__label"><strong>{{ ss.cup_label | escape }}:</strong> <span data-wac-picked-label>{{ picked_cup }}</span></h2>
-                <ul class="wac-pdp__sizes" role="list">
+                <h2 class="wac-pdp__label" id="{{ section.id }}-label-cup"><strong>{{ ss.cup_label | escape }}:</strong> <span data-wac-picked-label>{{ picked_cup }}</span></h2>
+                <ul class="wac-pdp__sizes" role="radiogroup" aria-labelledby="{{ section.id }}-label-cup">
                   {%- for c in cup_list -%}
                     {%- liquid
                       assign ok = false
@@ -632,8 +632,8 @@
                         endif
                       endfor
                     -%}
-                    <li class="wac-pdp__size">
-                      <input type="radio" class="wac-pdp__radio" id="{{ section.id }}-cup-{{ c }}" name="{{ section.id }}-cup" value="{{ c }}" data-wac-cup{% if c == picked_cup %} checked{% endif %}>
+                    <li class="wac-pdp__size" role="none">
+                      <input type="radio" class="wac-pdp__radio" id="{{ section.id }}-cup-{{ c }}" name="{{ section.id }}-cup" value="{{ c }}" data-wac-cup{% if c == picked_cup %} checked{% endif %}{% unless ok %} aria-label="{{ c }}, sold out"{% endunless %}>
                       <label for="{{ section.id }}-cup-{{ c }}"{% unless ok %} class="is-unavailable"{% endunless %}>{{ c }}</label>
                     </li>
                   {%- endfor -%}
@@ -642,13 +642,13 @@
             {%- else -%}
               <div class="wac-pdp__option" data-wac-option-group="{{ o_index }}">
                 <div class="wac-pdp__option-head">
-                  <h2 class="wac-pdp__label"><strong>{{ option.name | escape }}:</strong> <span data-wac-picked-label>{% if picked %}{{ picked.options[o_index] | escape }}{% endif %}</span></h2>
+                  <h2 class="wac-pdp__label" id="{{ section.id }}-label-o{{ o_index }}"><strong>{{ option.name | escape }}:</strong> <span data-wac-picked-label>{% if picked %}{{ picked.options[o_index] | escape }}{% endif %}</span></h2>
                   {%- if is_size -%}{{ size_guide }}{%- endif -%}
                 </div>
-                <ul class="wac-pdp__sizes" role="list">
+                <ul class="wac-pdp__sizes" role="radiogroup" aria-labelledby="{{ section.id }}-label-o{{ o_index }}">
                   {%- for value in option.values -%}
-                    <li class="wac-pdp__size">
-                      <input type="radio" class="wac-pdp__radio" id="{{ section.id }}-o{{ o_index }}-{{ forloop.index }}" name="{{ section.id }}-o{{ o_index }}" value="{{ value | escape }}" data-wac-option="{{ o_index }}"{% if picked and picked.options[o_index] == value %} checked{% endif %}>
+                    <li class="wac-pdp__size" role="none">
+                      <input type="radio" class="wac-pdp__radio" id="{{ section.id }}-o{{ o_index }}-{{ forloop.index }}" name="{{ section.id }}-o{{ o_index }}" value="{{ value | escape }}" data-wac-option="{{ o_index }}"{% if picked and picked.options[o_index] == value %} checked{% endif %}{% unless value.available %} aria-label="{{ value | escape }}, sold out"{% endunless %}>
                       <label for="{{ section.id }}-o{{ o_index }}-{{ forloop.index }}"{% unless value.available %} class="is-unavailable"{% endunless %}>{{ value | escape }}</label>
                     </li>
                   {%- endfor -%}
