@@ -120,6 +120,14 @@
           <span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/privacy-policy' | replace: '//', '/' }}">Privacy</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/terms-of-service' | replace: '//', '/' }}">Terms</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/refund-policy' | replace: '//', '/' }}">Refunds</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/shipping-policy' | replace: '//', '/' }}">Shipping</a>
         {%- endif -%}
       </p>
+      {%- comment -%} Payment icons (site audit, 18 Dec 2026): only the card types Shopify lists for the store's payment providers {%- endcomment -%}
+      {%- if section.settings.show_payment_icons and shop.enabled_payment_types.size > 0 -%}
+        <ul class="wac-footer__payments" aria-label="Payment methods">
+          {%- for type in shop.enabled_payment_types -%}
+            <li>{{ type | payment_type_svg_tag: class: 'wac-footer__pay-icon' }}</li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
     </div>
   </div>
 </footer>
@@ -149,7 +157,8 @@
   "class": "wac-section-footer",
   "max_blocks": 6,
   "settings": [
-    { "type": "checkbox", "id": "show_policy_links", "label": "Show Privacy, Terms, Refunds and Shipping links", "default": false }
+    { "type": "checkbox", "id": "show_policy_links", "label": "Show Privacy, Terms, Refunds and Shipping links", "default": false },
+    { "type": "checkbox", "id": "show_payment_icons", "label": "Show payment icons", "default": true }
   ],
   "blocks": [
     {

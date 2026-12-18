@@ -84,7 +84,15 @@
         toggle.setAttribute('aria-label', paused ? 'Play messages' : 'Pause messages');
         if (paused) stop(); else start();
       });
-      start();
+      // visitors who ask for less motion see one message at a time and move on with the arrow or play button
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        paused = true;
+        root.classList.add('is-paused');
+        toggle.setAttribute('aria-pressed', 'true');
+        toggle.setAttribute('aria-label', 'Play messages');
+      } else {
+        start();
+      }
     }
     function initAll() {
       document.querySelectorAll('[data-wac-promo]').forEach(init);

@@ -329,6 +329,13 @@
         }, { passive: true });
       }
 
+      // visitors who ask for less motion start with the slideshow paused; the play button starts it
+      if (calm.matches && slides.length > 1 && toggle) {
+        paused = true;
+        root.classList.add('is-paused');
+        toggle.setAttribute('aria-pressed', 'true');
+        toggle.setAttribute('aria-label', 'Play slideshow');
+      }
       go(0, false);
       start();
 

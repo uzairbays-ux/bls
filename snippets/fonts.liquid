@@ -9,16 +9,10 @@
     fetchpriority="low"
   >
 {%- endunless -%}
-{%- unless settings.type_subheading_font.system? -%}
-  <link
-    rel="preload"
-    as="font"
-    href="{{ settings.type_subheading_font | font_url }}"
-    type="font/woff2"
-    crossorigin
-    fetchpriority="low"
-  >
-{%- endunless -%}
+{%- comment -%}
+  The subheading font (Barlow Condensed, only for h5/h6 presets) is not preloaded: no BLS page shows it, so the
+  browser fetches it only if a page ever does (site audit, 18 Dec 2026).
+{%- endcomment -%}
 {%- unless settings.type_heading_font.system? -%}
   <link
     rel="preload"
