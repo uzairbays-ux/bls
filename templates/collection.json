@@ -345,7 +345,8 @@
             "collection": "3-for-9500",
             "title": "Any 3 bras for Rs.9,500",
             "show_on": "bundles,bundle,3-for-9500,3-for-7500,3-for-4500"
-          }
+          },
+          "disabled": true
         },
         "cat_o2": {
           "type": "category",
@@ -353,7 +354,8 @@
             "collection": "3-for-7500",
             "title": "Any 3 bras for Rs.7,500",
             "show_on": "bundles,bundle,3-for-9500,3-for-7500,3-for-4500"
-          }
+          },
+          "disabled": true
         },
         "cat_o3": {
           "type": "category",
@@ -361,7 +363,8 @@
             "collection": "3-for-4500",
             "title": "Any 3 slips & camis for Rs.4,500",
             "show_on": "bundles,bundle,3-for-9500,3-for-7500,3-for-4500"
-          }
+          },
+          "disabled": true
         }
       },
       "block_order": [
@@ -425,7 +428,7 @@
         "new_days": 30,
         "hide_size_flag": false,
         "show_sizes": true,
-        "tile_enabled": true,
+        "tile_enabled": false,
         "tile_row": 4,
         "tile_row_mobile": 3,
         "tile_side": "right",

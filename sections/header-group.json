@@ -6,7 +6,8 @@
  * or related systems. Please exercise caution as any changes
  * made to this file may be overwritten.
  * ------------------------------------------------------------
- */{
+ */
+{
   "type": "header",
   "name": "Header",
   "sections": {
@@ -159,7 +160,8 @@
             "text_mobile": "3 BRAS FOR Rs.7,500",
             "details_label": "SHOP",
             "link": "/collections/3-for-7500"
-          }
+          },
+          "disabled": true
         },
         "msg_sale": {
           "type": "message",
@@ -168,7 +170,8 @@
             "text_mobile": "3 SLIPS & CAMIS FOR Rs.4,500",
             "details_label": "SHOP",
             "link": "/collections/3-for-4500"
-          }
+          },
+          "disabled": true
         },
         "msg_9500": {
           "type": "message",
@@ -177,7 +180,8 @@
             "text_mobile": "3 BRAS FOR Rs.9,500",
             "details_label": "SHOP",
             "link": "/collections/3-for-9500"
-          }
+          },
+          "disabled": true
         },
         "msg_3500": {
           "type": "message",

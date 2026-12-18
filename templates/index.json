@@ -57,7 +57,8 @@
             "button_label": "SHOP SATIN SECRETS",
             "button_link": "/collections/satin-secrets",
             "image_mobile": "shopify://shop_images/Rosy_Bra.png"
-          }
+          },
+          "disabled": true
         },
         "slide_2": {
           "type": "slide",
@@ -101,10 +102,35 @@
             "text": "Stock up on your everyday favourites.",
             "button_label": "SHOP BUNDLES",
             "button_link": "shopify://collections/3-for-7500"
+          },
+          "disabled": true
+        },
+        "slide_festive": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
+            "image_asset": "",
+            "overlay": true,
+            "whole_image": false,
+            "whole_bg": "#ffffff",
+            "image_mobile_asset": "",
+            "position": "right",
+            "text_align": "left",
+            "preheader": "<strong>FESTIVE</strong> SALE",
+            "preheader_font": "expanded",
+            "heading": "UP TO\n70% OFF",
+            "heading_size": 45,
+            "heading_size_mobile": 25,
+            "heading_weight": "400",
+            "text": "",
+            "button_label": "SHOP THE SALE",
+            "button_link": "/collections/sale",
+            "image_mobile": "shopify://shop_images/Rosy_Bra.png"
           }
         }
       },
       "block_order": [
+        "slide_festive",
         "slide_pink_party",
         "slide_1",
         "slide_2",
@@ -1943,4 +1969,3 @@
     "carousel_shopbycategory"
   ]
 }
-
