@@ -400,6 +400,15 @@
   --menu-top-level-font-weight: 600;
 }
 
+/* Sale is always bold (festive sale, 18 Dec): top menu and the phone menu */
+.header-section .menu-list__link[href='/collections/sale'] {
+  --menu-top-level-font-weight: 700;
+}
+
+a.menu-drawer__menu-item[href='/collections/sale'] .menu-drawer__menu-item-text {
+  font-weight: 700;
+}
+
 /* actions: 22px icons, 42px apart */
 .header-section .header__column--right {
   gap: 0;

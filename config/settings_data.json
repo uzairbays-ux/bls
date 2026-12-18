@@ -80,6 +80,7 @@
     "variant_button_radius": 14,
     "variant_button_width": "equal-width-buttons",
     "wac_offer_show": false,
+    "wac_new_menu_items": "Sale, Satin Secrets",
     "wac_free_ship_threshold": 10000,
     "bls_seo_live": true,
     "seo_share_image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
