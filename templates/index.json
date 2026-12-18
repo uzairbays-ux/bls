@@ -12,6 +12,53 @@
     "bls_hero": {
       "type": "bls-hero",
       "blocks": {
+        "slide_bramazing": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/BLS-Bra-Mazing-Sale-desktop.jpg",
+            "image_asset": "",
+            "image_mobile": "shopify://shop_images/BLS-Bra-Mazing-Sale-mobile.jpg",
+            "overlay": false,
+            "whole_image": true,
+            "whole_bg": "#97816a",
+            "image_mobile_asset": "",
+            "position": "center",
+            "text_align": "center",
+            "preheader": "",
+            "preheader_font": "expanded",
+            "heading": "",
+            "heading_size": 45,
+            "heading_size_mobile": 25,
+            "heading_weight": "400",
+            "text": "",
+            "button_label": "",
+            "button_link": "/collections/sale"
+          }
+        },
+        "slide_festive": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
+            "image_asset": "",
+            "image_mobile": "shopify://shop_images/Rosy_Bra.png",
+            "overlay": true,
+            "whole_image": false,
+            "whole_bg": "#ffffff",
+            "image_mobile_asset": "",
+            "position": "right",
+            "text_align": "left",
+            "preheader": "<strong>FESTIVE</strong> SALE",
+            "preheader_font": "expanded",
+            "heading": "UP TO\n70% OFF",
+            "heading_size": 45,
+            "heading_size_mobile": 25,
+            "heading_weight": "400",
+            "text": "",
+            "button_label": "SHOP THE SALE",
+            "button_link": "/collections/sale"
+          }
+        },
         "slide_pink_party": {
           "type": "slide",
           "disabled": true,
@@ -38,9 +85,11 @@
         },
         "slide_1": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
             "image_asset": "",
+            "image_mobile": "shopify://shop_images/Rosy_Bra.png",
             "overlay": true,
             "whole_image": false,
             "whole_bg": "#ffffff",
@@ -55,13 +104,12 @@
             "heading_weight": "400",
             "text": "",
             "button_label": "SHOP SATIN SECRETS",
-            "button_link": "/collections/satin-secrets",
-            "image_mobile": "shopify://shop_images/Rosy_Bra.png"
-          },
-          "disabled": true
+            "button_link": "/collections/satin-secrets"
+          }
         },
         "slide_2": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.31.41.jpg",
             "image_asset": "",
@@ -84,6 +132,7 @@
         },
         "slide_3": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.32.10.jpg",
             "image_asset": "",
@@ -102,54 +151,6 @@
             "text": "Stock up on your everyday favourites.",
             "button_label": "SHOP BUNDLES",
             "button_link": "shopify://collections/3-for-7500"
-          },
-          "disabled": true
-        },
-        "slide_festive": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
-            "image_asset": "",
-            "overlay": true,
-            "whole_image": false,
-            "whole_bg": "#ffffff",
-            "image_mobile_asset": "",
-            "position": "right",
-            "text_align": "left",
-            "preheader": "<strong>FESTIVE</strong> SALE",
-            "preheader_font": "expanded",
-            "heading": "UP TO\n70% OFF",
-            "heading_size": 45,
-            "heading_size_mobile": 25,
-            "heading_weight": "400",
-            "text": "",
-            "button_label": "SHOP THE SALE",
-            "button_link": "/collections/sale",
-            "image_mobile": "shopify://shop_images/Rosy_Bra.png"
-          },
-          "disabled": true
-        },
-        "slide_bramazing": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/BLS-Bra-Mazing-Sale-desktop.jpg",
-            "image_asset": "",
-            "image_mobile": "shopify://shop_images/BLS-Bra-Mazing-Sale-mobile.jpg",
-            "overlay": false,
-            "whole_image": true,
-            "whole_bg": "#97816a",
-            "image_mobile_asset": "",
-            "position": "center",
-            "text_align": "center",
-            "preheader": "",
-            "preheader_font": "expanded",
-            "heading": "",
-            "heading_size": 45,
-            "heading_size_mobile": 25,
-            "heading_weight": "400",
-            "text": "",
-            "button_label": "",
-            "button_link": "/collections/sale"
           }
         }
       },
@@ -493,8 +494,69 @@
         "padding_y_mobile": 30
       }
     },
+    "bls_lifestyle_tiles": {
+      "type": "bls-tiles",
+      "blocks": {
+        "tile_sleep": {
+          "type": "tile",
+          "settings": {
+            "image": "shopify://shop_images/hix.ai-download-1781088063031.jpg",
+            "image_asset": "",
+            "image_mobile_asset": "",
+            "heading_line1": "Made For",
+            "heading_line2": "Slow Mornings",
+            "text": "Soft pajama sets for staying in, sleeping late and doing very little.",
+            "button_label": "SHOP SLEEPWEAR",
+            "link": "/collections/sleep-wear",
+            "button_link": ""
+          }
+        },
+        "tile_seamless": {
+          "type": "tile",
+          "settings": {
+            "image": "shopify://shop_images/hix.ai-download-1781088689103.jpg",
+            "image_asset": "",
+            "image_mobile_asset": "",
+            "heading_line1": "Introducing",
+            "heading_line2": "Barely There",
+            "text": "Seamless panties that stay smooth under everything you wear.",
+            "button_label": "SHOP PANTIES",
+            "link": "/collections/panties",
+            "button_link": ""
+          }
+        },
+        "tile_fit": {
+          "type": "tile",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.53.21.jpg",
+            "image_asset": "",
+            "image_mobile_asset": "",
+            "heading_line1": "The Perfect",
+            "heading_line2": "Fit",
+            "text": "Measure at home with our size calculator, or message our fit team and we'll help you choose.",
+            "button_label": "FIND YOUR FIT",
+            "link": "/pages/the-perfect-fit",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "tile_sleep",
+        "tile_seamless",
+        "tile_fit"
+      ],
+      "settings": {
+        "columns": 3,
+        "tile_height": 540,
+        "tile_height_mobile": 400,
+        "mobile_layout": "swipe",
+        "gap": 8,
+        "shade": 70
+      }
+    },
     "bls_iwt_fall": {
       "type": "bls-image-text",
+      "disabled": true,
       "name": "BLS image with text",
       "settings": {
         "image": "shopify://shop_images/hix.ai-download-1781088063031.jpg",
@@ -512,11 +574,11 @@
         "button_link": "",
         "background": "#fafafc",
         "margin_bottom": 0
-      },
-      "disabled": true
+      }
     },
     "bls_iwt_rewards": {
       "type": "bls-image-text",
+      "disabled": true,
       "name": "BLS image with text",
       "settings": {
         "image": "shopify://shop_images/hix.ai-download-1781088689103.jpg",
@@ -534,11 +596,11 @@
         "button_link": "",
         "background": "#fafafc",
         "margin_bottom": 0
-      },
-      "disabled": true
+      }
     },
     "bls_iwt_fit": {
       "type": "bls-image-text",
+      "disabled": true,
       "name": "BLS image with text",
       "settings": {
         "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.53.21.jpg",
@@ -556,8 +618,7 @@
         "button_link": "",
         "background": "#fafafc",
         "margin_bottom": 0
-      },
-      "disabled": true
+      }
     },
     "product_list_campaign": {
       "type": "product-list",
@@ -1912,66 +1973,6 @@
         "icons_shape": "none",
         "padding-block-start": 48,
         "padding-block-end": 48
-      }
-    },
-    "bls_lifestyle_tiles": {
-      "type": "bls-tiles",
-      "blocks": {
-        "tile_sleep": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1781088063031.jpg",
-            "image_asset": "",
-            "image_mobile_asset": "",
-            "heading_line1": "Made For",
-            "heading_line2": "Slow Mornings",
-            "text": "Soft pajama sets for staying in, sleeping late and doing very little.",
-            "button_label": "SHOP SLEEPWEAR",
-            "link": "/collections/sleep-wear",
-            "button_link": ""
-          }
-        },
-        "tile_seamless": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1781088689103.jpg",
-            "image_asset": "",
-            "image_mobile_asset": "",
-            "heading_line1": "Introducing",
-            "heading_line2": "Barely There",
-            "text": "Seamless panties that stay smooth under everything you wear.",
-            "button_label": "SHOP PANTIES",
-            "link": "/collections/panties",
-            "button_link": ""
-          }
-        },
-        "tile_fit": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.53.21.jpg",
-            "image_asset": "",
-            "image_mobile_asset": "",
-            "heading_line1": "The Perfect",
-            "heading_line2": "Fit",
-            "text": "Measure at home with our size calculator, or message our fit team and we'll help you choose.",
-            "button_label": "FIND YOUR FIT",
-            "link": "/pages/the-perfect-fit",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "tile_sleep",
-        "tile_seamless",
-        "tile_fit"
-      ],
-      "settings": {
-        "columns": 3,
-        "tile_height": 540,
-        "tile_height_mobile": 400,
-        "mobile_layout": "swipe",
-        "gap": 8,
-        "shade": 70
       }
     }
   },
