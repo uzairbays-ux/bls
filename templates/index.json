@@ -126,10 +126,35 @@
             "button_label": "SHOP THE SALE",
             "button_link": "/collections/sale",
             "image_mobile": "shopify://shop_images/Rosy_Bra.png"
+          },
+          "disabled": true
+        },
+        "slide_bramazing": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/BLS-Bra-Mazing-Sale-desktop.jpg",
+            "image_asset": "",
+            "image_mobile": "shopify://shop_images/BLS-Bra-Mazing-Sale-mobile.jpg",
+            "overlay": false,
+            "whole_image": true,
+            "whole_bg": "#97816a",
+            "image_mobile_asset": "",
+            "position": "center",
+            "text_align": "center",
+            "preheader": "",
+            "preheader_font": "expanded",
+            "heading": "",
+            "heading_size": 45,
+            "heading_size_mobile": 25,
+            "heading_weight": "400",
+            "text": "",
+            "button_label": "",
+            "button_link": "/collections/sale"
           }
         }
       },
       "block_order": [
+        "slide_bramazing",
         "slide_festive",
         "slide_pink_party",
         "slide_1",
