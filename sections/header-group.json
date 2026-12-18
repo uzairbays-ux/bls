@@ -188,9 +188,19 @@
             "details_label": "SHOP",
             "link": "/collections/3-for-3500"
           }
+        },
+        "msg_festive": {
+          "type": "message",
+          "settings": {
+            "text": "FESTIVE SALE: UP TO 70% OFF",
+            "text_mobile": "FESTIVE SALE: UP TO 70% OFF",
+            "details_label": "SHOP",
+            "link": "/collections/sale"
+          }
         }
       },
       "block_order": [
+        "msg_festive",
         "msg_shipping",
         "msg_rewards",
         "msg_9500",
