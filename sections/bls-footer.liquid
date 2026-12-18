@@ -120,13 +120,27 @@
           <span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/privacy-policy' | replace: '//', '/' }}">Privacy</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/terms-of-service' | replace: '//', '/' }}">Terms</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/refund-policy' | replace: '//', '/' }}">Refunds</a><span class="wac-footer__sep" aria-hidden="true">|</span><a href="{{ routes.root_url | append: 'policies/shipping-policy' | replace: '//', '/' }}">Shipping</a>
         {%- endif -%}
       </p>
-      {%- comment -%} Payment icons (site audit, 18 Dec 2026): only the card types Shopify lists for the store's payment providers {%- endcomment -%}
-      {%- if section.settings.show_payment_icons and shop.enabled_payment_types.size > 0 -%}
-        <ul class="wac-footer__payments" aria-label="Payment methods">
-          {%- for type in shop.enabled_payment_types -%}
-            <li>{{ type | payment_type_svg_tag: class: 'wac-footer__pay-icon' }}</li>
-          {%- endfor -%}
-        </ul>
+      {%- comment -%}
+        Payment icons (site audit, 18 Dec 2026). BLS takes payment through PayFast (cards, wallets, bank) and cash on
+        delivery; Shopify lists no card types for PayFast, so the icons come from the setting below unless Shopify lists some.
+      {%- endcomment -%}
+      {%- liquid
+        assign pay_types = shop.enabled_payment_types
+        if pay_types.size == 0
+          assign pay_types = section.settings.payment_icons_fallback | remove: ' ' | split: ','
+        endif
+      -%}
+      {%- if section.settings.show_payment_icons -%}
+        {%- if pay_types.size > 0 or section.settings.payment_cod_label != blank -%}
+          <ul class="wac-footer__payments" aria-label="Payment methods">
+            {%- for type in pay_types -%}
+              <li>{{ type | payment_type_svg_tag: class: 'wac-footer__pay-icon' }}</li>
+            {%- endfor -%}
+            {%- if section.settings.payment_cod_label != blank -%}
+              <li class="wac-footer__pay-text">{{ section.settings.payment_cod_label | escape }}</li>
+            {%- endif -%}
+          </ul>
+        {%- endif -%}
       {%- endif -%}
     </div>
   </div>
@@ -158,7 +172,9 @@
   "max_blocks": 6,
   "settings": [
     { "type": "checkbox", "id": "show_policy_links", "label": "Show Privacy, Terms, Refunds and Shipping links", "default": false },
-    { "type": "checkbox", "id": "show_payment_icons", "label": "Show payment icons", "default": true }
+    { "type": "checkbox", "id": "show_payment_icons", "label": "Show payment icons", "default": true },
+    { "type": "text", "id": "payment_icons_fallback", "label": "Card icons when Shopify lists none", "info": "Comma-separated Shopify payment types, e.g. visa, master", "default": "visa, master" },
+    { "type": "text", "id": "payment_cod_label", "label": "Text after the icons", "default": "Cash on delivery" }
   ],
   "blocks": [
     {
