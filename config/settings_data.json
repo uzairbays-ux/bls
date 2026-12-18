@@ -79,7 +79,7 @@
     "variant_button_border_width": 1,
     "variant_button_radius": 14,
     "variant_button_width": "equal-width-buttons",
-    "wac_offer_show": true,
+    "wac_offer_show": false,
     "wac_free_ship_threshold": 10000,
     "bls_seo_live": true,
     "seo_share_image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
@@ -96,7 +96,7 @@
       },
       "3043103654335303468": {
         "type": "shopify://apps/shinetrust-product-badges/blocks/shine-trust-embed/02c12337-3f93-45f7-a60d-aabc0cb2c5dd",
-        "disabled": false,
+        "disabled": true,
         "settings": {}
       },
       "10372961000425990538": {
