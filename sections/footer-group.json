@@ -57,7 +57,9 @@
             "label_3": "Shop Bras",
             "url_3": "/collections/bras",
             "label_4": "Teens",
-            "url_4": "/collections/teens"
+            "url_4": "/collections/teens",
+            "label_5": "Fit & Care Guides",
+            "url_5": "/blogs/trending"
           }
         },
         "col_signup": {
