@@ -148,8 +148,8 @@
         "msg_shipping": {
           "type": "message",
           "settings": {
-            "text": "FREE SHIPPING ON ORDERS ABOVE Rs.9,999",
-            "text_mobile": "FREE SHIPPING ABOVE Rs.9,999",
+            "text": "FREE SHIPPING ON ORDERS FROM Rs.9,500",
+            "text_mobile": "FREE SHIPPING FROM Rs.9,500",
             "details_label": ""
           }
         },

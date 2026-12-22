@@ -1115,7 +1115,7 @@
         "text_1": {
           "type": "text",
           "settings": {
-            "text": "<p>Free shipping above Rs.9,999</p>",
+            "text": "<p>Free shipping from Rs.9,500</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",

@@ -2347,7 +2347,7 @@
         "type": "number",
         "id": "wac_free_ship_threshold",
         "label": "Free shipping from (Rs.)",
-        "default": 9999,
+        "default": 9500,
         "info": "Shows a progress bar in the cart. 0 hides it."
       },
       {
@@ -2389,7 +2389,7 @@
         "type": "textarea",
         "id": "seo_home_desc",
         "label": "Home page search description",
-        "default": "Shop bras, panties, nightwear and lingerie sets from British Lingerie Studio (BLS). 12 stores in Pakistan, free delivery over Rs.9,999 and cash on delivery.",
+        "default": "Shop bras, panties, nightwear and lingerie sets from British Lingerie Studio (BLS). 12 stores in Pakistan, free delivery from Rs.9,500 and cash on delivery.",
         "info": "Shown under the home page in Google. About 150 characters. Empty uses the description from Online Store > Preferences."
       },
       {
@@ -2397,7 +2397,7 @@
         "id": "seo_desc_end",
         "label": "End of built search descriptions",
         "info": "Added to products and collections that have no search description of their own.",
-        "default": "Free delivery over Rs.9,999, cash on delivery across Pakistan."
+        "default": "Free delivery from Rs.9,500, cash on delivery across Pakistan."
       },
       {
         "type": "text",

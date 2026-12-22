@@ -3,7 +3,7 @@
   rupees). Lives inside the cart items markup, so Horizon re-renders it after every cart change.
 {%- enddoc -%}
 {%- liquid
-  assign threshold = settings.wac_free_ship_threshold | default: 9999 | times: 100
+  assign threshold = settings.wac_free_ship_threshold | default: 9500 | times: 100
   assign remaining = threshold | minus: cart.total_price
   assign pct = cart.total_price | times: 100 | divided_by: threshold
   if pct > 100

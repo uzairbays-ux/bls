@@ -317,7 +317,7 @@
         "sold_out_label": "Sold out",
         "adding_label": "Adding...",
         "added_label": "Added to cart",
-        "ship_text": "<p>Free shipping on orders above Rs.9,999</p>",
+        "ship_text": "<p>Free shipping on orders from Rs.9,500</p>",
         "note_text": "<p>Cash on delivery available.</p>",
         "match_heading": "Complete your look",
         "match_collection": "panties",
@@ -366,7 +366,7 @@
           "type": "question",
           "settings": {
             "question": "Is shipping free?",
-            "answer": "<p>Yes, shipping is free on domestic orders above Rs.9,999.</p>"
+            "answer": "<p>Yes, shipping is free on domestic orders of Rs.9,500 or more.</p>"
           }
         },
         "faq_cod": {
@@ -1159,7 +1159,7 @@
                     "text_vp1": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Free shipping above Rs.9,999</p>",
+                        "text": "<p>Free shipping from Rs.9,500</p>",
                         "width": "fit-content",
                         "max_width": "none",
                         "alignment": "left",
