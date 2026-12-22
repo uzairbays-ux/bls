@@ -39,7 +39,7 @@
           "type": "slide",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
+            "image": "shopify://shop_images/bls-pink-lace-lingerie-hero.webp",
             "image_asset": "",
             "image_mobile": "shopify://shop_images/Rosy_Bra.png",
             "overlay": true,
@@ -63,9 +63,9 @@
           "type": "slide",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/1580_x_800_desktop.jpg",
+            "image": "shopify://shop_images/bls-pink-party-sale-desktop.jpg",
             "image_asset": "",
-            "image_mobile": "shopify://shop_images/844_x_440_mobile.jpg",
+            "image_mobile": "shopify://shop_images/bls-pink-party-sale-mobile.jpg",
             "overlay": false,
             "whole_image": true,
             "whole_bg": "#e9658c",
@@ -87,7 +87,7 @@
           "type": "slide",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1791960371382.webp",
+            "image": "shopify://shop_images/bls-pink-lace-lingerie-hero.webp",
             "image_asset": "",
             "image_mobile": "shopify://shop_images/Rosy_Bra.png",
             "overlay": true,
@@ -111,7 +111,7 @@
           "type": "slide",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.31.41.jpg",
+            "image": "shopify://shop_images/bls-bra-and-panty-sets-outdoors.jpg",
             "image_asset": "",
             "overlay": true,
             "whole_image": false,
@@ -134,7 +134,7 @@
           "type": "slide",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.32.10.jpg",
+            "image": "shopify://shop_images/bls-lingerie-beach.jpg",
             "image_asset": "",
             "overlay": true,
             "whole_image": false,
@@ -175,7 +175,7 @@
         "tile_1": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-11-03_at_16.15.57.jpg",
+            "image": "shopify://shop_images/bls-black-lace-bralette-back.jpg",
             "image_asset": "",
             "image_mobile_asset": "",
             "heading_line1": "Bras For",
@@ -189,7 +189,7 @@
         "tile_2": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.23.40.jpg",
+            "image": "shopify://shop_images/bls-lace-panties-flat-lay.jpg",
             "image_asset": "",
             "image_mobile_asset": "",
             "heading_line1": "Soft, Light",
@@ -203,7 +203,7 @@
         "tile_3": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.22.34.jpg",
+            "image": "shopify://shop_images/bls-pink-lace-bra-panty-set.jpg",
             "image_asset": "",
             "image_mobile_asset": "",
             "heading_line1": "Lace, Satin &",
@@ -217,7 +217,7 @@
         "tile_4": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-11-03_at_16.16.14.jpg",
+            "image": "shopify://shop_images/bls-shapewear-nude-bodysuit.jpg",
             "image_asset": "",
             "image_mobile_asset": "",
             "heading_line1": "Smooth From",
@@ -251,7 +251,7 @@
         "item_01": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/hix-download-1776943199268-1776943203047.png",
+            "image": "shopify://shop_images/bls-push-up-bra-navy.jpg",
             "image_asset": "",
             "title": "Push Up",
             "text": "extra lift, natural shape",
@@ -262,7 +262,7 @@
           "type": "item",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1781169793340_copy.png",
+            "image": "shopify://shop_images/bls-strapless-bra-black.jpg",
             "image_asset": "",
             "title": "Strapless",
             "text": "stays put, no straps needed",
@@ -272,7 +272,7 @@
         "item_03": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.05.13.jpg",
+            "image": "shopify://shop_images/bls-t-shirt-bra-black.jpg",
             "image_asset": "",
             "title": "T-Shirt",
             "text": "smooth under anything you wear",
@@ -282,7 +282,7 @@
         "item_04": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.09.04.jpg",
+            "image": "shopify://shop_images/bls-wireless-bra-nude.jpg",
             "image_asset": "",
             "title": "Wireless",
             "text": "soft comfort, no underwire",
@@ -293,7 +293,7 @@
           "type": "item",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.13.07.jpg",
+            "image": "shopify://shop_images/bls-full-coverage-bra-purple.jpg",
             "image_asset": "",
             "title": "Full Coverage",
             "text": "more cover, all-day ease",
@@ -303,7 +303,7 @@
         "item_06": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.06.22.jpg",
+            "image": "shopify://shop_images/bls-sports-bra-burgundy.jpg",
             "image_asset": "",
             "title": "Sport",
             "text": "made to keep up with you",
@@ -313,7 +313,7 @@
         "item_07": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.14.29.jpg",
+            "image": "shopify://shop_images/bls-seamless-bra-nude.jpg",
             "image_asset": "",
             "title": "Seamless",
             "text": "no lines, just smooth comfort",
@@ -323,7 +323,7 @@
         "item_08": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.17.02.jpg",
+            "image": "shopify://shop_images/bls-nursing-bra-nude.jpg",
             "image_asset": "",
             "title": "Nursing",
             "text": "gentle support for new mums",
@@ -333,7 +333,7 @@
         "item_09": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1769589348891.png",
+            "image": "shopify://shop_images/bls-lace-bra-red.jpg",
             "image_asset": "",
             "title": "Lace",
             "text": "soft lace with a pretty finish",
@@ -343,7 +343,7 @@
         "item_10": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.19.07.jpg",
+            "image": "shopify://shop_images/bls-front-open-bra-grey.jpg",
             "image_asset": "",
             "title": "Front Open",
             "text": "easy on, easy off",
@@ -399,7 +399,7 @@
         "heading": "Best Sellers",
         "subheading": "The styles our customers keep coming back for.",
         "collection": "bras",
-        "image": "shopify://shop_images/WhatsApp_Image_2026-11-02_at_18.07.03.jpg",
+        "image": "shopify://shop_images/bls-best-sellers-navy-bra.jpg",
         "link_label": "Shop now",
         "max_products": 10,
         "badge": "",
@@ -414,7 +414,7 @@
           "settings": {
             "collection": "satin-secrets",
             "label": "Satin",
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.36.33.jpg",
+            "image": "shopify://shop_images/bls-fabric-satin.jpg",
             "link": ""
           }
         },
@@ -423,7 +423,7 @@
           "settings": {
             "collection": "sleep-wear-silk",
             "label": "Ribbed",
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.42.25.jpg",
+            "image": "shopify://shop_images/bls-fabric-ribbed.jpg",
             "link": "/search?q=ribbed&type=product"
           }
         },
@@ -432,7 +432,7 @@
           "settings": {
             "collection": "bras-lace",
             "label": "Lace",
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.40.05.jpg",
+            "image": "shopify://shop_images/bls-fabric-lace.jpg",
             "link": ""
           }
         },
@@ -441,7 +441,7 @@
           "settings": {
             "collection": "bras-cotton",
             "label": "Cotton",
-            "image": "shopify://shop_images/hix.ai-download-1778133174405_2905eb96-6b85-404b-828b-ad8b58980abb.jpg",
+            "image": "shopify://shop_images/bls-fabric-cotton.jpg",
             "link": ""
           }
         },
@@ -450,7 +450,7 @@
           "settings": {
             "collection": "bras-polyester-polyamide",
             "label": "Polyamide",
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.44.31.jpg",
+            "image": "shopify://shop_images/bls-fabric-polyamide.jpg",
             "link": ""
           }
         }
@@ -500,7 +500,7 @@
         "tile_sleep": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1781088063031.jpg",
+            "image": "shopify://shop_images/bls-sleepwear-red-satin-pajamas.jpg",
             "image_asset": "",
             "image_mobile_asset": "",
             "heading_line1": "Made For",
@@ -514,7 +514,7 @@
         "tile_seamless": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/hix.ai-download-1781088689103.jpg",
+            "image": "shopify://shop_images/bls-seamless-panties.jpg",
             "image_asset": "",
             "image_mobile_asset": "",
             "heading_line1": "Introducing",
@@ -528,7 +528,7 @@
         "tile_fit": {
           "type": "tile",
           "settings": {
-            "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.53.21.jpg",
+            "image": "shopify://shop_images/bls-find-your-fit-measuring.jpg",
             "image_asset": "",
             "image_mobile_asset": "",
             "heading_line1": "The Perfect",
@@ -559,7 +559,7 @@
       "disabled": true,
       "name": "BLS image with text",
       "settings": {
-        "image": "shopify://shop_images/hix.ai-download-1781088063031.jpg",
+        "image": "shopify://shop_images/bls-sleepwear-red-satin-pajamas.jpg",
         "image_shape": "natural",
         "image_asset": "",
         "image_mobile_asset": "",
@@ -581,7 +581,7 @@
       "disabled": true,
       "name": "BLS image with text",
       "settings": {
-        "image": "shopify://shop_images/hix.ai-download-1781088689103.jpg",
+        "image": "shopify://shop_images/bls-seamless-panties.jpg",
         "image_shape": "square",
         "image_asset": "",
         "image_mobile_asset": "",
@@ -603,7 +603,7 @@
       "disabled": true,
       "name": "BLS image with text",
       "settings": {
-        "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.53.21.jpg",
+        "image": "shopify://shop_images/bls-find-your-fit-measuring.jpg",
         "image_shape": "square",
         "image_asset": "",
         "image_mobile_asset": "",

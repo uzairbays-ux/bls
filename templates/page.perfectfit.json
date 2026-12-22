@@ -12,7 +12,7 @@
     "hero": {
       "type": "bls-fit-hero",
       "settings": {
-        "image": "shopify://shop_images/hix.ai-download-1781091068827_copy.webp",
+        "image": "shopify://shop_images/bls-perfect-fit-hero.jpg",
         "image_position": "center top",
         "background": "#f2ede9",
         "heading": "Your best fit <em>starts here</em>",

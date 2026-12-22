@@ -3,7 +3,7 @@
     "hero": {
       "type": "bls-fit-hero",
       "settings": {
-        "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.32.10.jpg",
+        "image": "shopify://shop_images/bls-lingerie-beach.jpg",
         "image_position": "center top",
         "background": "#f2ede9",
         "heading": "About <em>Us</em>",
@@ -17,7 +17,7 @@
     "fabricate": {
       "type": "bls-image-text",
       "settings": {
-        "image": "shopify://shop_images/WhatsApp_Image_2026-10-29_at_17.23.40.jpg",
+        "image": "shopify://shop_images/bls-lace-panties-flat-lay.jpg",
         "image_asset": "",
         "image_mobile_asset": "",
         "image_position": "left",
@@ -37,7 +37,7 @@
     "embrace": {
       "type": "bls-image-text",
       "settings": {
-        "image": "shopify://shop_images/WhatsApp_Image_2026-11-03_at_16.15.57.jpg",
+        "image": "shopify://shop_images/bls-black-lace-bralette-back.jpg",
         "image_asset": "",
         "image_mobile_asset": "",
         "image_position": "right",

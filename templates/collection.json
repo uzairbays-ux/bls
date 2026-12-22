@@ -52,7 +52,7 @@
           "type": "category",
           "settings": {
             "collection": "sports-bra",
-            "image": "shopify://shop_images/440x660_Bra_Closeup.png",
+            "image": "shopify://shop_images/bls-sports-bra-pink.jpg",
             "title": "Sports",
             "show_on": "bras,padded,non-padded,wired-1,non-wired,bras-lace,bras-cotton,bralette,seamless-bra,panties-bundles-sets-bra-panty-sets,bras-polyester-polyamide,bras-skin-shade,pushup,front-open,by-style-crop-top,maternity,teens-bra,bras-bundles-sets-bra-panty-sets,strapless-1,strapless,nursing-bras"
           }
@@ -107,7 +107,7 @@
           "disabled": true,
           "settings": {
             "collection": "non-padded",
-            "image": "shopify://shop_images/WhatsApp_Image_2026-11-02_at_18.07.03.jpg",
+            "image": "shopify://shop_images/bls-best-sellers-navy-bra.jpg",
             "title": "Non Padded",
             "show_on": "bras,padded,non-padded,wired-1,non-wired,bras-lace,bras-cotton,bralette,seamless-bra,panties-bundles-sets-bra-panty-sets,bras-polyester-polyamide,bras-skin-shade,pushup,front-open,by-style-crop-top,maternity,teens-bra,bras-bundles-sets-bra-panty-sets,strapless-1,strapless,nursing-bras"
           }
@@ -180,7 +180,7 @@
           "type": "category",
           "settings": {
             "collection": "seamless-panties",
-            "image": "shopify://shop_images/Seamless_80f6e69c-7c19-42e1-a11e-cf810ea273e2.webp",
+            "image": "shopify://shop_images/bls-seamless-panty-nude-back.webp",
             "title": "Seamless",
             "show_on": "panties,hipster,panties-lace-1,panties-cotton,panties-polyester-polyamide,panties-panty-sets,teens-panty,breathable-lace-panty,seamless-panties,highwaisted,boxer-panties,classic-panties,panty-packs"
           }
@@ -218,7 +218,7 @@
           "disabled": true,
           "settings": {
             "collection": "panties-cotton",
-            "image": "shopify://shop_images/hix.ai-download-1788252230324.jpg",
+            "image": "shopify://shop_images/bls-cotton-panty-purple.jpg",
             "title": "Cotton",
             "show_on": "panties,hipster,panties-lace-1,panties-cotton,panties-polyester-polyamide,panties-panty-sets,teens-panty,breathable-lace-panty,seamless-panties,highwaisted,boxer-panties,classic-panties,panty-packs"
           }
